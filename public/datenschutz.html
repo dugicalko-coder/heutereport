@@ -30,6 +30,7 @@
 <section class="w narrow legal"><h2>Verantwortlicher</h2><p>Digital Denker e.U., Huttengasse 18-24/3/7, 1160 Wien.</p>
 <h2>Zugriffsdaten</h2><p>Beim Aufruf der Website verarbeitet der Webserver technisch notwendige Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite) zur Bereitstellung und Sicherheit (Art. 6 Abs. 1 lit. f DSGVO).</p>
 <h2>Kontaktformular und Newsletter</h2><p>Angaben aus dem Kontaktformular verwenden wir nur zur Bearbeitung der Anfrage. Für den Newsletter speichern wir deine E-Mail-Adresse nach Bestätigung (Double-Opt-in), Abmeldung jederzeit möglich.</p>
+<h2>Angebotsanfragen</h2><p>Wenn du über ein Anfrageformular ein Angebot anforderst, verarbeiten wir Name, E-Mail, Telefon, PLZ und Nachricht auf Grundlage deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), um die Anfrage zu bearbeiten und an passende Fachbetriebe weiterzugeben. Der Versand erfolgt über den E-Mail-Dienst FormSubmit. Die Einwilligung kannst du jederzeit widerrufen.</p>
 <h2>Google Maps</h2><p>Auf der Kontaktseite ist eine Karte von Google Maps eingebunden. Dabei können Daten an Google übertragen werden. Details in der Datenschutzerklärung von Google.</p>
 <h2>Deine Rechte</h2><p>Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Beschwerden an die Österreichische Datenschutzbehörde.</p>
 <p class="note">Vorlage: vor Livegang an eingesetzte Dienste (Hosting, Analyse, Werbung) anpassen.</p></section>
@@ -46,5 +47,9 @@
 <p class="copy">Alle Fotos auf heutereport.at sind als Symbolbilder gekennzeichnet und mit KI (ChatGPT) erstellt.<br>© 2026 heutereport.at · Medieninhaber: Digital Denker e.U., Wien</p>
 </div></footer>
 <script>{const d=new Date(),el=document.getElementById('today');if(el)el.textContent=d.toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+for(const f of document.querySelectorAll('form[data-lead]'))f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.msg'),b=f.querySelector('button'),d=Object.fromEntries(new FormData(f));d.consent=f.consent.checked;
+if(!d.name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)||!d.consent){m.textContent='Bitte Name, gültige E-Mail und Zustimmung angeben.';return}
+b.disabled=true;m.textContent='Wird gesendet …';try{const r=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
+if(r.ok&&j.ok){f.reset();m.textContent='Danke! Deine Anfrage ist angekommen, wir melden uns in Kürze.'}else m.textContent=j.error||'Senden fehlgeschlagen, bitte später erneut versuchen.'}catch(x){m.textContent='Senden fehlgeschlagen, bitte später erneut versuchen.'}b.disabled=false});
 for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Danke! In der Live-Version kommt jetzt die Bestätigungs-Mail.';f.reset()})}</script>
 </body></html>

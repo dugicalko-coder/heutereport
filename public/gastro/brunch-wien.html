@@ -28,6 +28,17 @@
 <main>
 <section class="rhead img" style="--c:#8a5a00;--bgi:url(../img/r-gastro.jpg)"><div class="w"><nav class="crumb" aria-label="Brotkrumen"><a href="../index.html">Startseite</a> / <a href="../gastro.html">Gastro</a> / <a href="../gastro/brunch-wien.html">Brunch Wien</a></nav><h1>Brunch Wien</h1><p>Brunch in Wien: worauf es ankommt, die besten Viertel fürs Frühstück am Wochenende und wann man reservieren sollte.</p><nav class="pills inv"><a href="../gastro/brunch-wien.html" aria-current=page>Brunch Wien</a></nav></div></section>
 <section class="w"><h2 class="sec">Artikel zu Brunch Wien</h2><div class="grid"><article class="card "><a href="../blogs/brunch-wien-tipps.html"><figure class="ph"><img src="../img/brunch-wien-tipps.jpg" alt="Brunch in Wien: So findest du das richtige Lokal fürs Wochenende" width="1200" height="800" loading=lazy decoding="async"><span class="ki">KI-Symbolbild</span></figure><span class="chip" style="--c:#8a5a00">Gastro</span><h3>Brunch in Wien: So findest du das richtige Lokal fürs Wochenende</h3><p>Vom Kaffeehausfrühstück bis Bowl und Eggs Benedict: Was ein guter Brunch in Wien kostet und wann man reservieren sollte.</p><time datetime="2026-12-12">12.12.2026</time></a></article></div></section>
+<section class="w narrow"><section class="lead-box" id="anfrage"><h2>Kostenloses Angebot zu Brunch Wien anfragen</h2>
+<p>Unverbindlich und kostenlos: Wir leiten deine Anfrage an geprüfte Fachbetriebe aus Wien und Umgebung weiter. Du bekommst in der Regel innerhalb von 48 Stunden eine Rückmeldung.</p>
+<form class="lf" data-lead novalidate><input type="hidden" name="topic" value="Brunch Wien"><input type="hidden" name="page" value="/gastro/brunch-wien">
+<div class="lfg"><div><label for="lf-n">Name *</label><input id="lf-n" name="name" autocomplete="name" required></div>
+<div><label for="lf-e">E-Mail *</label><input id="lf-e" name="email" type="email" autocomplete="email" required></div>
+<div><label for="lf-t">Telefon</label><input id="lf-t" name="phone" type="tel" autocomplete="tel"></div>
+<div><label for="lf-p">PLZ</label><input id="lf-p" name="plz" inputmode="numeric" maxlength="5" autocomplete="postal-code"></div></div>
+<label for="lf-m">Dein Vorhaben</label><textarea id="lf-m" name="message" rows="4" placeholder="z. B. Einfamilienhaus in 1220 Wien, Dachfläche ca. 40 m², Umsetzung im Frühjahr"></textarea>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="cb"><input type="checkbox" name="consent" required> Ich stimme zu, dass meine Angaben zur Bearbeitung der Anfrage gespeichert und an passende Fachbetriebe weitergegeben werden. Details in der <a href="../datenschutz.html">Datenschutzerklärung</a>. *</label>
+<button>Anfrage senden</button><p class="msg" aria-live="polite"></p></form></section></section>
 <section class="w narrow"><h2 class="sec">Brunch Wien: häufige Fragen</h2><div class="faq"><details><summary>Muss man in Wien für Brunch reservieren?</summary><p>Am Samstag und Sonntag zwischen 10 und 13 Uhr ist in beliebten Lokalen eine Reservierung fast immer nötig.</p></details></div></section>
 </main>
 <footer class="foot"><div class="w">
@@ -42,5 +53,9 @@
 <p class="copy">Alle Fotos auf heutereport.at sind als Symbolbilder gekennzeichnet und mit KI (ChatGPT) erstellt.<br>© 2026 heutereport.at · Medieninhaber: Digital Denker e.U., Wien</p>
 </div></footer>
 <script>{const d=new Date(),el=document.getElementById('today');if(el)el.textContent=d.toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+for(const f of document.querySelectorAll('form[data-lead]'))f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.msg'),b=f.querySelector('button'),d=Object.fromEntries(new FormData(f));d.consent=f.consent.checked;
+if(!d.name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)||!d.consent){m.textContent='Bitte Name, gültige E-Mail und Zustimmung angeben.';return}
+b.disabled=true;m.textContent='Wird gesendet …';try{const r=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
+if(r.ok&&j.ok){f.reset();m.textContent='Danke! Deine Anfrage ist angekommen, wir melden uns in Kürze.'}else m.textContent=j.error||'Senden fehlgeschlagen, bitte später erneut versuchen.'}catch(x){m.textContent='Senden fehlgeschlagen, bitte später erneut versuchen.'}b.disabled=false});
 for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Danke! In der Live-Version kommt jetzt die Bestätigungs-Mail.';f.reset()})}</script>
 </body></html>

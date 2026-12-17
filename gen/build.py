@@ -151,6 +151,10 @@ def page(path, title, desc, body, clean, schemas=(), active=None):
 <p class="copy">Alle Fotos auf heutereport.at sind als Symbolbilder gekennzeichnet und mit KI (ChatGPT) erstellt.<br>© 2026 heutereport.at · Medieninhaber: {ORG["name"]}, Wien</p>
 </div></footer>
 <script>{{const d=new Date(),el=document.getElementById('today');if(el)el.textContent=d.toLocaleDateString('de-AT',{{weekday:'long',day:'numeric',month:'long',year:'numeric'}});
+for(const f of document.querySelectorAll('form[data-lead]'))f.addEventListener('submit',async e=>{{e.preventDefault();const m=f.querySelector('.msg'),b=f.querySelector('button'),d=Object.fromEntries(new FormData(f));d.consent=f.consent.checked;
+if(!d.name||!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(d.email)||!d.consent){{m.textContent='Bitte Name, gültige E-Mail und Zustimmung angeben.';return}}
+b.disabled=true;m.textContent='Wird gesendet …';try{{const r=await fetch('/api/lead',{{method:'POST',headers:{{'Content-Type':'application/json'}},body:JSON.stringify(d)}});const j=await r.json().catch(()=>({{}}));
+if(r.ok&&j.ok){{f.reset();m.textContent='Danke! Deine Anfrage ist angekommen, wir melden uns in Kürze.'}}else m.textContent=j.error||'Senden fehlgeschlagen, bitte später erneut versuchen.'}}catch(x){{m.textContent='Senden fehlgeschlagen, bitte später erneut versuchen.'}}b.disabled=false}});
 for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('submit',e=>{{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Danke! In der Live-Version kommt jetzt die Bestätigungs-Mail.';f.reset()}})}}</script>
 </body></html>'''
     fp = os.path.join(OUT, path)
@@ -159,6 +163,21 @@ for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('su
 
 def card(b, P, size=""):
     return f'''<article class="card {size}"><a href="{P}{burl(b)}">{photo(b.get("img",b["slug"]),P,b["title"])}<span class="chip" style="--c:{RCOL[b["ressort"]]}">{E(RNAME[b["ressort"]])}</span><h3>{E(b["title"])}</h3><p>{E(b["lead"])}</p><time datetime="{b["date"]}">{dfmt(b["date"])}{(", "+b["time"]+" Uhr") if b.get("time") else ""}</time></a></article>'''
+
+LEAD_RES = {"bauen-wohnen","wirtschaft"}
+def lead_form(topic, page, P):
+    t = E(topic)
+    return f'''<section class="lead-box" id="anfrage"><h2>Kostenloses Angebot zu {t} anfragen</h2>
+<p>Unverbindlich und kostenlos: Wir leiten deine Anfrage an geprüfte Fachbetriebe aus Wien und Umgebung weiter. Du bekommst in der Regel innerhalb von 48 Stunden eine Rückmeldung.</p>
+<form class="lf" data-lead novalidate><input type="hidden" name="topic" value="{t}"><input type="hidden" name="page" value="{E(page)}">
+<div class="lfg"><div><label for="lf-n">Name *</label><input id="lf-n" name="name" autocomplete="name" required></div>
+<div><label for="lf-e">E-Mail *</label><input id="lf-e" name="email" type="email" autocomplete="email" required></div>
+<div><label for="lf-t">Telefon</label><input id="lf-t" name="phone" type="tel" autocomplete="tel"></div>
+<div><label for="lf-p">PLZ</label><input id="lf-p" name="plz" inputmode="numeric" maxlength="5" autocomplete="postal-code"></div></div>
+<label for="lf-m">Dein Vorhaben</label><textarea id="lf-m" name="message" rows="4" placeholder="z. B. Einfamilienhaus in 1220 Wien, Dachfläche ca. 40 m², Umsetzung im Frühjahr"></textarea>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="cb"><input type="checkbox" name="consent" required> Ich stimme zu, dass meine Angaben zur Bearbeitung der Anfrage gespeichert und an passende Fachbetriebe weitergegeben werden. Details in der <a href="{P}datenschutz.html">Datenschutzerklärung</a>. *</label>
+<button>Anfrage senden</button><p class="msg" aria-live="polite"></p></form></section>'''
 
 def crumb_html(items, P):
     return '<nav class="crumb" aria-label="Brotkrumen">' + " / ".join(f'<a href="{P}{u}">{E(n)}</a>' for n,u in items) + '</nav>'
@@ -231,6 +250,7 @@ def subs():
                 extra = '<ol class="bez">' + "".join(f'<li id="b{i+1}"><b>{i+1}.</b> {E(b)} <span>{1000+(i+1)*10} Wien</span></li>' for i,b in enumerate(BEZIRKE)) + '</ol>'
             body = f'''<section class="rhead img" style="--c:{RCOL[r]};--bgi:url(../img/r-{r}.jpg)"><div class="w">{crumb_html([("Startseite","index.html"),(RNAME[r],f"{r}.html"),(h1,path)],P)}<h1>{E(h1)}</h1><p>{E(intro)}</p><nav class="pills inv">{sib}</nav></div></section>
 <section class="w">{extra}<h2 class="sec">Artikel zu {E(h1)}</h2><div class="grid">{"".join(card(b,P) for b in rel)}</div></section>
+<section class="w narrow">{lead_form(h1, f"/{r}/{slug}", P)}</section>
 <section class="w narrow"><h2 class="sec">{E(h1)}: häufige Fragen</h2>{faq_html(faq)}</section>'''
             page(path, f"{h1}: News, Tipps & Kosten 2026 | heutereport.at", intro, body, f"/{r}/{slug}",
                  [crumbs_schema([("Startseite","/"),(RNAME[r],f"/{r}"),(h1,f"/{r}/{slug}")]), faq_schema(faq)], active=r)
@@ -257,6 +277,7 @@ def blogs():
 <nav class="toc" aria-label="Inhalt"><b>Inhalt</b>{toc}</nav>
 {secs}
 <p class="hint">Alle Preise sind Richtwerte zur Orientierung (Stand {dfmt(b["date"])}). Für dein Projekt immer aktuelle Angebote und Förderbedingungen einholen.</p>
+{lead_form(b.get("lead_topic") or b["title"].split(":")[0], bclean(b), P) if (b.get("lead_topic") or r in LEAD_RES) else ""}
 <h2>Häufige Fragen</h2>{faq_html(b["faq"])}
 {f'<h2>Mehr zum Thema</h2><nav class="pills alt">{subl}</nav>' if subl else ""}
 </div>
@@ -298,6 +319,7 @@ def static():
 <section class="w narrow legal"><h2>Verantwortlicher</h2><p>{ORG["name"]}, {ORG["street"]}, {ORG["zip"]} Wien.</p>
 <h2>Zugriffsdaten</h2><p>Beim Aufruf der Website verarbeitet der Webserver technisch notwendige Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite) zur Bereitstellung und Sicherheit (Art. 6 Abs. 1 lit. f DSGVO).</p>
 <h2>Kontaktformular und Newsletter</h2><p>Angaben aus dem Kontaktformular verwenden wir nur zur Bearbeitung der Anfrage. Für den Newsletter speichern wir deine E-Mail-Adresse nach Bestätigung (Double-Opt-in), Abmeldung jederzeit möglich.</p>
+<h2>Angebotsanfragen</h2><p>Wenn du über ein Anfrageformular ein Angebot anforderst, verarbeiten wir Name, E-Mail, Telefon, PLZ und Nachricht auf Grundlage deiner Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), um die Anfrage zu bearbeiten und an passende Fachbetriebe weiterzugeben. Der Versand erfolgt über den E-Mail-Dienst FormSubmit. Die Einwilligung kannst du jederzeit widerrufen.</p>
 <h2>Google Maps</h2><p>Auf der Kontaktseite ist eine Karte von Google Maps eingebunden. Dabei können Daten an Google übertragen werden. Details in der Datenschutzerklärung von Google.</p>
 <h2>Deine Rechte</h2><p>Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Beschwerden an die Österreichische Datenschutzbehörde.</p>
 <p class="note">Vorlage: vor Livegang an eingesetzte Dienste (Hosting, Analyse, Werbung) anpassen.</p></section>'''
@@ -325,6 +347,7 @@ def newspages():
 <p class="by">Von <a href="{P}redaktion.html#{n["desk"]}">{E(d[0])}</a> · <time datetime="{n["date"]}T{n["time"]}">{dfmt(n["date"])}, {n["time"]} Uhr</time></p></div></header>
 <div class="w narrow pbody"><figure class="ph wide"><img src="{P}img/{n["img"]}.jpg" alt="{E(n["title"])}" width="1200" height="800" decoding="async"><figcaption>Symbolbild, KI-generiert (erstellt mit ChatGPT). Das Foto zeigt keine reale Situation.</figcaption></figure>
 {secs}
+{lead_form(n.get("lead_topic") or RNAME[r], bclean(n), P) if (n.get("lead_topic") or r in LEAD_RES) else ""}
 <div class="hint"><b>Quellen</b><ul>{src}</ul>Dieser Artikel wurde mit KI-Unterstützung auf Basis der genannten Quellen erstellt.</div>
 </div>
 <section class="w"><h2 class="sec">Weitere Nachrichten</h2><div class="grid">{"".join(card(x,P) for x in rel)}</div></section>

@@ -34,6 +34,7 @@
 <nav class="toc" aria-label="Inhalt"><b>Inhalt</b><a href="#s0">Die Brunch-Viertel</a><a href="#s1">Buffet oder à la carte?</a><a href="#s2">Was Brunch kostet</a><a href="#s3">Reservieren!</a></nav>
 <h2 id="s0">Die Brunch-Viertel</h2><p>Neubau, Josefstadt und das Gebiet um den Karmelitermarkt haben eine hohe Dichte an Frühstückslokalen. Auch rund um den Naschmarkt wird man fündig.</p><h2 id="s1">Buffet oder à la carte?</h2><p>Buffets lohnen sich für große Runden mit Zeit. À la carte ist meist frischer und schneller, gerade zu zweit.</p><h2 id="s2">Was Brunch kostet</h2><p>Ein Frühstücksteller mit Getränk liegt in Wien grob zwischen 15 und 30 Euro, Buffets oft darüber.</p><h2 id="s3">Reservieren!</h2><p>Samstag und Sonntag zwischen 10 und 13 Uhr sind beliebte Lokale fast immer voll. Wer spontan geht, kommt besser vor 9:30 Uhr oder nach 13 Uhr.</p>
 <p class="hint">Alle Preise sind Richtwerte zur Orientierung (Stand 12.12.2026). Für dein Projekt immer aktuelle Angebote und Förderbedingungen einholen.</p>
+
 <h2>Häufige Fragen</h2><div class="faq"><details><summary>Gibt es veganen Brunch in Wien?</summary><p>Ja, viele Lokale bieten vegane Optionen an, einige Adressen sind komplett pflanzlich.</p></details></div>
 <h2>Mehr zum Thema</h2><nav class="pills alt"><a href="../gastro/brunch-wien.html">Brunch Wien</a></nav>
 </div>
@@ -52,5 +53,9 @@
 <p class="copy">Alle Fotos auf heutereport.at sind als Symbolbilder gekennzeichnet und mit KI (ChatGPT) erstellt.<br>© 2026 heutereport.at · Medieninhaber: Digital Denker e.U., Wien</p>
 </div></footer>
 <script>{const d=new Date(),el=document.getElementById('today');if(el)el.textContent=d.toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+for(const f of document.querySelectorAll('form[data-lead]'))f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.msg'),b=f.querySelector('button'),d=Object.fromEntries(new FormData(f));d.consent=f.consent.checked;
+if(!d.name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)||!d.consent){m.textContent='Bitte Name, gültige E-Mail und Zustimmung angeben.';return}
+b.disabled=true;m.textContent='Wird gesendet …';try{const r=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
+if(r.ok&&j.ok){f.reset();m.textContent='Danke! Deine Anfrage ist angekommen, wir melden uns in Kürze.'}else m.textContent=j.error||'Senden fehlgeschlagen, bitte später erneut versuchen.'}catch(x){m.textContent='Senden fehlgeschlagen, bitte später erneut versuchen.'}b.disabled=false});
 for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Danke! In der Live-Version kommt jetzt die Bestätigungs-Mail.';f.reset()})}</script>
 </body></html>

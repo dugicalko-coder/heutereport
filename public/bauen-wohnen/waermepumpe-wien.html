@@ -28,6 +28,17 @@
 <main>
 <section class="rhead img" style="--c:#b45309;--bgi:url(../img/r-bauen-wohnen.jpg)"><div class="w"><nav class="crumb" aria-label="Brotkrumen"><a href="../index.html">Startseite</a> / <a href="../bauen-wohnen.html">Bauen &amp; Wohnen</a> / <a href="../bauen-wohnen/waermepumpe-wien.html">Wärmepumpe Wien</a></nav><h1>Wärmepumpe Wien</h1><p>Heizung tauschen in Wien: Wärmepumpe, Fernwärme oder Hybrid. Kosten, Förderungen und was im Altbau funktioniert.</p><nav class="pills inv"><a href="../bauen-wohnen/photovoltaik-wien.html">Photovoltaik Wien</a><a href="../bauen-wohnen/photovoltaikanlage-kosten.html">Photovoltaikanlage Kosten</a><a href="../bauen-wohnen/dachausbau-wien.html">Dachausbau Wien</a><a href="../bauen-wohnen/zubau-wien.html">Zubau Wien</a><a href="../bauen-wohnen/waermepumpe-wien.html" aria-current=page>Wärmepumpe Wien</a></nav></div></section>
 <section class="w"><h2 class="sec">Artikel zu Wärmepumpe Wien</h2><div class="grid"><article class="card "><a href="../blogs/heizung-tauschen-wien.html"><figure class="ph"><img src="../img/heizung-tauschen-wien.jpg" alt="Heizung tauschen in Wien: Wärmepumpe, Fernwärme oder Hybrid?" width="1200" height="800" loading=lazy decoding="async"><span class="ki">KI-Symbolbild</span></figure><span class="chip" style="--c:#b45309">Bauen &amp; Wohnen</span><h3>Heizung tauschen in Wien: Wärmepumpe, Fernwärme oder Hybrid?</h3><p>Raus aus Gas: Welche Heizung im Wiener Altbau und im Einfamilienhaus passt und mit welchen Kosten zu rechnen ist.</p><time datetime="2026-12-07">7.12.2026</time></a></article></div></section>
+<section class="w narrow"><section class="lead-box" id="anfrage"><h2>Kostenloses Angebot zu Wärmepumpe Wien anfragen</h2>
+<p>Unverbindlich und kostenlos: Wir leiten deine Anfrage an geprüfte Fachbetriebe aus Wien und Umgebung weiter. Du bekommst in der Regel innerhalb von 48 Stunden eine Rückmeldung.</p>
+<form class="lf" data-lead novalidate><input type="hidden" name="topic" value="Wärmepumpe Wien"><input type="hidden" name="page" value="/bauen-wohnen/waermepumpe-wien">
+<div class="lfg"><div><label for="lf-n">Name *</label><input id="lf-n" name="name" autocomplete="name" required></div>
+<div><label for="lf-e">E-Mail *</label><input id="lf-e" name="email" type="email" autocomplete="email" required></div>
+<div><label for="lf-t">Telefon</label><input id="lf-t" name="phone" type="tel" autocomplete="tel"></div>
+<div><label for="lf-p">PLZ</label><input id="lf-p" name="plz" inputmode="numeric" maxlength="5" autocomplete="postal-code"></div></div>
+<label for="lf-m">Dein Vorhaben</label><textarea id="lf-m" name="message" rows="4" placeholder="z. B. Einfamilienhaus in 1220 Wien, Dachfläche ca. 40 m², Umsetzung im Frühjahr"></textarea>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="cb"><input type="checkbox" name="consent" required> Ich stimme zu, dass meine Angaben zur Bearbeitung der Anfrage gespeichert und an passende Fachbetriebe weitergegeben werden. Details in der <a href="../datenschutz.html">Datenschutzerklärung</a>. *</label>
+<button>Anfrage senden</button><p class="msg" aria-live="polite"></p></form></section></section>
 <section class="w narrow"><h2 class="sec">Wärmepumpe Wien: häufige Fragen</h2><div class="faq"><details><summary>Funktioniert eine Wärmepumpe im Altbau?</summary><p>Oft ja, wenn die Vorlauftemperatur nicht zu hoch sein muss. Größere Heizkörper oder Dämmung verbessern die Effizienz deutlich.</p></details><details><summary>Gibt es Förderungen?</summary><p>Bund und Stadt Wien fördern den Umstieg von fossilen Heizungen. Die Bedingungen ändern sich regelmäßig, daher immer den aktuellen Stand prüfen, bevor Aufträge vergeben werden.</p></details></div></section>
 </main>
 <footer class="foot"><div class="w">
@@ -42,5 +53,9 @@
 <p class="copy">Alle Fotos auf heutereport.at sind als Symbolbilder gekennzeichnet und mit KI (ChatGPT) erstellt.<br>© 2026 heutereport.at · Medieninhaber: Digital Denker e.U., Wien</p>
 </div></footer>
 <script>{const d=new Date(),el=document.getElementById('today');if(el)el.textContent=d.toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+for(const f of document.querySelectorAll('form[data-lead]'))f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.msg'),b=f.querySelector('button'),d=Object.fromEntries(new FormData(f));d.consent=f.consent.checked;
+if(!d.name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)||!d.consent){m.textContent='Bitte Name, gültige E-Mail und Zustimmung angeben.';return}
+b.disabled=true;m.textContent='Wird gesendet …';try{const r=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
+if(r.ok&&j.ok){f.reset();m.textContent='Danke! Deine Anfrage ist angekommen, wir melden uns in Kürze.'}else m.textContent=j.error||'Senden fehlgeschlagen, bitte später erneut versuchen.'}catch(x){m.textContent='Senden fehlgeschlagen, bitte später erneut versuchen.'}b.disabled=false});
 for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Danke! In der Live-Version kommt jetzt die Bestätigungs-Mail.';f.reset()})}</script>
 </body></html>

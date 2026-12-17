@@ -168,7 +168,7 @@ BLOGS = [
    ("Tipps für den Besuch", "Mit Öffis anreisen, Häferlpfand einplanen und, wenn möglich, unter der Woche gehen. Öffnungszeiten und Termine sind je Markt unterschiedlich, daher vorab auf den offiziellen Seiten prüfen."),
   ],
   faq=[("Bis wann haben die Christkindlmärkte in Wien offen?", "Viele Märkte schließen am 24. oder 26. Dezember, einige werden danach als Silvester- oder Wintermarkt weitergeführt.")]),
- dict(slug="partyraum-mieten-wien", ressort="kultur-freizeit", date="2026-12-05",
+ dict(slug="partyraum-mieten-wien", ressort="kultur-freizeit", lead_topic="Partyraum in Wien", date="2026-12-05",
   title="Partyraum mieten in Wien: Preise, Tipps und Checkliste",
   kw="partyraum mieten wien, partyraum wien, location geburtstag wien",
   lead="Geburtstag, Firmenfeier oder Silvester: Worauf du beim Mieten eines Partyraums in Wien achten solltest.",

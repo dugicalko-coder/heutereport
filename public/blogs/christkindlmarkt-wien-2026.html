@@ -34,6 +34,7 @@
 <nav class="toc" aria-label="Inhalt"><b>Inhalt</b><a href="#s0">Rathausplatz: der Klassiker</a><a href="#s1">Spittelberg: Kunsthandwerk in Gassen</a><a href="#s2">Schönbrunn und Belvedere</a><a href="#s3">Am Hof und Freyung</a><a href="#s4">Tipps für den Besuch</a></nav>
 <h2 id="s0">Rathausplatz: der Klassiker</h2><p>Der Wiener Christkindlmarkt vor dem Rathaus ist der größte und bekannteste. Am Wochenende ist er sehr voll, unter der Woche am frühen Nachmittag deutlich entspannter.</p><h2 id="s1">Spittelberg: Kunsthandwerk in Gassen</h2><p>Zwischen den Biedermeierhäusern im 7. Bezirk gibt es viel Kunsthandwerk statt Massenware. Ideal für Geschenke.</p><h2 id="s2">Schönbrunn und Belvedere</h2><p>Vor den Schlössern ist die Kulisse das Highlight. Beide Märkte eignen sich gut für Familien und Besuch von auswärts.</p><h2 id="s3">Am Hof und Freyung</h2><p>In der Innenstadt liegen mehrere kleinere Märkte nah beieinander, gut für einen Rundgang mit Punsch zwischendurch.</p><h2 id="s4">Tipps für den Besuch</h2><p>Mit Öffis anreisen, Häferlpfand einplanen und, wenn möglich, unter der Woche gehen. Öffnungszeiten und Termine sind je Markt unterschiedlich, daher vorab auf den offiziellen Seiten prüfen.</p>
 <p class="hint">Alle Preise sind Richtwerte zur Orientierung (Stand 15.12.2026). Für dein Projekt immer aktuelle Angebote und Förderbedingungen einholen.</p>
+
 <h2>Häufige Fragen</h2><div class="faq"><details><summary>Bis wann haben die Christkindlmärkte in Wien offen?</summary><p>Viele Märkte schließen am 24. oder 26. Dezember, einige werden danach als Silvester- oder Wintermarkt weitergeführt.</p></details></div>
 <h2>Mehr zum Thema</h2><nav class="pills alt"><a href="../kultur-freizeit/partyraum-mieten-wien.html">Partyraum mieten Wien</a><a href="../kultur-freizeit/veranstaltungen-wien.html">Veranstaltungen Wien</a></nav>
 </div>
@@ -52,5 +53,9 @@
 <p class="copy">Alle Fotos auf heutereport.at sind als Symbolbilder gekennzeichnet und mit KI (ChatGPT) erstellt.<br>© 2026 heutereport.at · Medieninhaber: Digital Denker e.U., Wien</p>
 </div></footer>
 <script>{const d=new Date(),el=document.getElementById('today');if(el)el.textContent=d.toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+for(const f of document.querySelectorAll('form[data-lead]'))f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.msg'),b=f.querySelector('button'),d=Object.fromEntries(new FormData(f));d.consent=f.consent.checked;
+if(!d.name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)||!d.consent){m.textContent='Bitte Name, gültige E-Mail und Zustimmung angeben.';return}
+b.disabled=true;m.textContent='Wird gesendet …';try{const r=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
+if(r.ok&&j.ok){f.reset();m.textContent='Danke! Deine Anfrage ist angekommen, wir melden uns in Kürze.'}else m.textContent=j.error||'Senden fehlgeschlagen, bitte später erneut versuchen.'}catch(x){m.textContent='Senden fehlgeschlagen, bitte später erneut versuchen.'}b.disabled=false});
 for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Danke! In der Live-Version kommt jetzt die Bestätigungs-Mail.';f.reset()})}</script>
 </body></html>

@@ -34,6 +34,17 @@
 <nav class="toc" aria-label="Inhalt"><b>Inhalt</b><a href="#s0">Was ein Partyraum kostet</a><a href="#s1">Größe richtig wählen</a><a href="#s2">Lärm und Uhrzeit</a><a href="#s3">Anreise und Parken</a><a href="#s4">Checkliste vor der Buchung</a></nav>
 <h2 id="s0">Was ein Partyraum kostet</h2><p>Kleine Räume gibt es oft ab rund 150 bis 300 Euro pro Abend. Größere Locations mit Musikanlage, Küche und Reinigung kosten deutlich mehr. Kaution und Endreinigung sind häufig extra.</p><h2 id="s1">Größe richtig wählen</h2><p>Pro Gast mit rund 1,5 bis 2 m² rechnen, mit Tanzfläche mehr. Lieber etwas kleiner und voll als groß und leer.</p><h2 id="s2">Lärm und Uhrzeit</h2><p>In Wohnhäusern gilt Nachtruhe. Frag nach, bis wann Musik erlaubt ist und ob der Raum schallgedämmt ist.</p><h2 id="s3">Anreise und Parken</h2><p>Eine gute Öffi-Anbindung ist in Wien wichtiger als Parkplätze. Bei Bezirken mit Kurzparkzone den Gästen Garagen in der Nähe nennen.</p><h2 id="s4">Checkliste vor der Buchung</h2><p>Schriftlicher Vertrag, Stornobedingungen, inkludierte Ausstattung, Getränke selbst mitbringen ja oder nein, Ansprechperson am Abend.</p>
 <p class="hint">Alle Preise sind Richtwerte zur Orientierung (Stand 5.12.2026). Für dein Projekt immer aktuelle Angebote und Förderbedingungen einholen.</p>
+<section class="lead-box" id="anfrage"><h2>Kostenloses Angebot zu Partyraum in Wien anfragen</h2>
+<p>Unverbindlich und kostenlos: Wir leiten deine Anfrage an geprüfte Fachbetriebe aus Wien und Umgebung weiter. Du bekommst in der Regel innerhalb von 48 Stunden eine Rückmeldung.</p>
+<form class="lf" data-lead novalidate><input type="hidden" name="topic" value="Partyraum in Wien"><input type="hidden" name="page" value="/blogs/partyraum-mieten-wien">
+<div class="lfg"><div><label for="lf-n">Name *</label><input id="lf-n" name="name" autocomplete="name" required></div>
+<div><label for="lf-e">E-Mail *</label><input id="lf-e" name="email" type="email" autocomplete="email" required></div>
+<div><label for="lf-t">Telefon</label><input id="lf-t" name="phone" type="tel" autocomplete="tel"></div>
+<div><label for="lf-p">PLZ</label><input id="lf-p" name="plz" inputmode="numeric" maxlength="5" autocomplete="postal-code"></div></div>
+<label for="lf-m">Dein Vorhaben</label><textarea id="lf-m" name="message" rows="4" placeholder="z. B. Einfamilienhaus in 1220 Wien, Dachfläche ca. 40 m², Umsetzung im Frühjahr"></textarea>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="cb"><input type="checkbox" name="consent" required> Ich stimme zu, dass meine Angaben zur Bearbeitung der Anfrage gespeichert und an passende Fachbetriebe weitergegeben werden. Details in der <a href="../datenschutz.html">Datenschutzerklärung</a>. *</label>
+<button>Anfrage senden</button><p class="msg" aria-live="polite"></p></form></section>
 <h2>Häufige Fragen</h2><div class="faq"><details><summary>Wie früh sollte ich einen Partyraum buchen?</summary><p>Für Wochenenden im Dezember und im Sommer am besten zwei bis drei Monate vorher.</p></details></div>
 <h2>Mehr zum Thema</h2><nav class="pills alt"><a href="../kultur-freizeit/partyraum-mieten-wien.html">Partyraum mieten Wien</a><a href="../kultur-freizeit/veranstaltungen-wien.html">Veranstaltungen Wien</a></nav>
 </div>
@@ -52,5 +63,9 @@
 <p class="copy">Alle Fotos auf heutereport.at sind als Symbolbilder gekennzeichnet und mit KI (ChatGPT) erstellt.<br>© 2026 heutereport.at · Medieninhaber: Digital Denker e.U., Wien</p>
 </div></footer>
 <script>{const d=new Date(),el=document.getElementById('today');if(el)el.textContent=d.toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+for(const f of document.querySelectorAll('form[data-lead]'))f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.msg'),b=f.querySelector('button'),d=Object.fromEntries(new FormData(f));d.consent=f.consent.checked;
+if(!d.name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)||!d.consent){m.textContent='Bitte Name, gültige E-Mail und Zustimmung angeben.';return}
+b.disabled=true;m.textContent='Wird gesendet …';try{const r=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
+if(r.ok&&j.ok){f.reset();m.textContent='Danke! Deine Anfrage ist angekommen, wir melden uns in Kürze.'}else m.textContent=j.error||'Senden fehlgeschlagen, bitte später erneut versuchen.'}catch(x){m.textContent='Senden fehlgeschlagen, bitte später erneut versuchen.'}b.disabled=false});
 for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Danke! In der Live-Version kommt jetzt die Bestätigungs-Mail.';f.reset()})}</script>
 </body></html>

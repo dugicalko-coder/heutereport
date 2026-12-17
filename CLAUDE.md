@@ -16,3 +16,8 @@ Statisches Nachrichtenportal für Wien. Medieninhaber: Digital Denker e.U. Deplo
 3. Eigene Worte, 200–350 Wörter, sachlich, österreichisches Deutsch. Keine erfundenen Personen als Autoren: Byline ist immer ein Ressort, Artikel sind als KI-unterstützt gekennzeichnet.
 4. Fotos: wenn `OPENAI_API_KEY` gesetzt ist, `MODEL=gpt-image-2.6-sunburst python3 -I gen/gen.py public/img jobs.json` mit `[[slug, prompt], ...]` aufrufen, danach auf 1200 px Breite verkleinern (Pillow, JPEG Qualität 80). Ohne Key: Ressort-Foto wird automatisch genutzt.
 5. `python3 -I gen/build.py public/`, interne Links prüfen, committen und auf `main` pushen.
+
+## Lead-Formulare
+- Jeder Beitrag über Firmen/Leistungen (Ressorts bauen-wohnen und wirtschaft automatisch, sonst `"lead_topic": "<Thema>"` im Eintrag setzen) bekommt ein Anfrageformular mit DSGVO-Zustimmung.
+- Formulare senden an `/api/lead` (Vercel-Funktion `api/lead.js`), die per FormSubmit an die Adresse in der Vercel-Umgebungsvariable `LEAD_EMAIL` mailt. Die Adresse nie ins HTML schreiben.
+- Bei neuen Firmen-News (z. B. PV, Sanierung, Handwerk, Partyraum, Gastro-Betrieb) `lead_topic` setzen.
