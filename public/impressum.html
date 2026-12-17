@@ -17,7 +17,7 @@
 
 </head>
 <body>
-<div class="top"><div class="w"><span id="today">Mittwoch, 17. Dezember 2026</span><span>Wien, Österreich</span><span class="sp"></span><a href="index.html#newsletter">Newsletter</a><a href="kontakt.html">Hinweis geben</a></div></div>
+<div class="top"><div class="w"><span id="today"></span><span>Wien, Österreich</span><span class="sp"></span><a href="kontakt.html">Hinweis geben</a></div></div>
 <header class="mast"><div class="w">
 <a class="logo" href="index.html" aria-label="heutereport.at Startseite"><span class="mk">hr</span><span><b>heute</b>report<i>.at</i></span></a>
 <p class="claim">Nachrichten für Wien. Jeden Tag.</p>
@@ -29,8 +29,8 @@
 <section class="rhead" style="--c:#111"><div class="w"><nav class="crumb" aria-label="Brotkrumen"><a href="index.html">Startseite</a> / <a href="impressum.html">Impressum</a></nav><h1>Impressum</h1><p>Angaben gemäß § 5 ECG, § 25 MedienG und § 14 UGB.</p></div></section>
 <section class="w narrow legal">
 <h2>Medieninhaber und Herausgeber</h2><p><b>Digital Denker e.U.</b><br>Inhaber: Alminko Dugic<br>Huttengasse 18-24/3/7<br>1160 Wien, Österreich</p>
-<h2>Unternehmensdaten</h2><p>Rechtsform: eingetragenes Einzelunternehmen<br>Firmenbuchnummer: FN 512208y<br>Firmenbuchgericht: Handelsgericht Wien<br>UID-Nummer: <mark>wird ergänzt</mark><br>Mitglied der Wirtschaftskammer Wien</p>
-<h2>Kontakt</h2><p>E-Mail: <mark>wird ergänzt</mark><br>Telefon: <mark>wird ergänzt</mark></p>
+<h2>Unternehmensdaten</h2><p>Rechtsform: eingetragenes Einzelunternehmen<br>Firmenbuchnummer: FN 512208y<br>Firmenbuchgericht: Handelsgericht Wien<br>UID-Nummer: auf Anfrage<br>Mitglied der Wirtschaftskammer Wien</p>
+<h2>Kontakt</h2><p>E-Mail: <a href="mailto:office@digitaldenker.at">office@digitaldenker.at</a><br>Telefon: <a href="tel:+436509241652">+43 650 9241652</a></p>
 <h2>Blattlinie (§ 25 Abs. 4 MedienG)</h2><p>heutereport.at ist ein unabhängiges Online-Nachrichtenportal mit Schwerpunkt Wien. Es informiert über lokale Politik, Chronik, Wirtschaft, Bauen und Wohnen, Kultur, Gastronomie und Sport. Bezahlte Inhalte werden als „Anzeige“ oder „Werbung“ gekennzeichnet.</p>
 <h2>Haftung für Inhalte und Links</h2><p>Die Inhalte wurden mit größter Sorgfalt erstellt. Für Richtigkeit, Vollständigkeit und Aktualität wird keine Gewähr übernommen. Für Inhalte verlinkter externer Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
 <h2>Online-Streitbeilegung</h2><p>Verbraucher können Beschwerden an die Online-Streitbeilegungsplattform der EU richten: <a href="https://ec.europa.eu/consumers/odr">ec.europa.eu/consumers/odr</a>.</p>
@@ -48,5 +48,7 @@
 <p class="copy">Alle Fotos auf heutereport.at sind als Symbolbilder gekennzeichnet und mit KI (ChatGPT) erstellt.<br>© 2026 heutereport.at · Medieninhaber: Digital Denker e.U., Wien</p>
 </div></footer>
 <script>{const d=new Date(),el=document.getElementById('today');if(el)el.textContent=d.toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Danke! In der Live-Version kommt jetzt die Bestätigungs-Mail.';f.reset()})}</script>
+const f=document.querySelector('form[data-mail]');if(f)f.addEventListener('submit',e=>{e.preventDefault();const v=i=>document.getElementById(i).value.trim();
+location.href='mailto:office@digitaldenker.at?subject='+encodeURIComponent('heutereport.at: '+v('ct'))+'&body='+encodeURIComponent(v('cx')+'\r\n\r\n'+v('cn')+'\r\n'+v('cm'));
+f.querySelector('.msg').textContent='Dein E-Mail-Programm öffnet sich mit der fertigen Nachricht. Bitte dort auf Senden klicken.'})}</script>
 </body></html>
