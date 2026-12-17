@@ -1,0 +1,13 @@
+RewriteEngine On
+# https + ohne www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://heutereport.at%{REQUEST_URI} [L,R=301]
+# /index.html -> /
+RewriteRule ^index\.html$ / [L,R=301]
+# .html in URLs entfernen
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [L,R=301]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]

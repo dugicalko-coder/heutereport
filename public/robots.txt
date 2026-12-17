@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heutereport.at/sitemap.xml
+Sitemap: https://heutereport.at/news-sitemap.xml

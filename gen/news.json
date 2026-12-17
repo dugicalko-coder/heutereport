@@ -1,0 +1,69 @@
+[
+ {
+  "slug": "wetter-wien-mild-vor-weihnachten-kaum-schnee",
+  "ressort": "chronik",
+  "date": "2026-12-17", "time": "11:40",
+  "desk": "redaktion-wien",
+  "top": true,
+  "title": "Wetter in Wien: Bis zu 14 Grad am Wochenende, weiße Weihnachten unwahrscheinlich",
+  "lead": "Nach einem grauen Donnerstag wird es in Wien deutlich milder. Die Chance auf Schnee zu Weihnachten liegt laut Prognosen bei rund 15 Prozent.",
+  "body": [
+   ["", "Der Donnerstag zeigt sich in Wien grau und kühl: Hochnebel, Tiefstwerte um 0 bis 1 Grad und Höchstwerte von nur 2 bis 4 Grad. Niederschlag ist kaum zu erwarten."],
+   ["Deutlich milder zum Wochenende", "Schon am Freitag steigen die Temperaturen spürbar, je nach Modell auf 8 bis 10 Grad. Am Samstag sind rund 12 Grad möglich, am Sonntag sogar 12 bis 14 Grad. Gegen Sonntagabend steigt die Regenwahrscheinlichkeit."],
+   ["Und zu Weihnachten?", "Zu Beginn der Weihnachtswoche soll es schrittweise abkühlen. Für den Heiligen Abend werden derzeit etwa 6 Grad prognostiziert, für den Christtag rund 5 Grad. Eine geschlossene Schneedecke in der Innenstadt gilt als eher unwahrscheinlich: Für die Messstation Hohe Warte wird die Chance auf weiße Weihnachten mit rund 15 Prozent angegeben."],
+   ["In den Bergen sieht es besser aus", "Wer unbedingt Schnee will, muss in die Berge: In hohen Alpenlagen gelten weiße Weihnachten laut Meteorologen als praktisch sicher. Im Arlberggebiet lagen Mitte Dezember bereits mehr als 40 Zentimeter Schnee."]
+  ],
+  "sources": [["wientoday.at, Wetter Wien 17. Dezember", "https://wientoday.at/wetter-wien-heute-17-dezember-schnee-zu-weihnachten/"], ["meinbezirk.at, Wetter Donnerstag", "https://www.meinbezirk.at/wien/c-lokales/der-donnerstag-bringt-nebel-nieselregen-und-niedrige-temperaturen_a9077329"]],
+  "prompt": "Foggy grey December morning in Vienna, view along the Ringstrasse with bare trees, a red-white tram in the distance, pedestrians with umbrellas seen from behind, wet pavement."
+ },
+ {
+  "slug": "wiener-linien-160-neue-niederflur-strassenbahnen",
+  "ressort": "wien",
+  "date": "2026-12-17", "time": "09:15",
+  "desk": "redaktion-wien",
+  "title": "Wiener Linien suchen 160 neue Straßenbahnen: Ende der alten Hochflur-Bims in Sicht",
+  "lead": "Mit einer europaweiten Markterkundung starten Stadt und Wiener Linien die Suche nach der nächsten Bim-Generation. In Betrieb gehen sollen die neuen Züge Mitte der 2030er-Jahre.",
+  "body": [
+   ["", "Die Stadt Wien und die Wiener Linien haben im Dezember eine europaweite Markterkundung für rund 160 neue Niederflur-Straßenbahnen gestartet. Die Fahrzeuge sollen die etwa 45 Jahre alten Hochflur-Garnituren vom Typ E2 sowie die erste Generation der ULF-Züge ersetzen."],
+   ["Platz für rund 210 Fahrgäste", "Geplant sind Züge für rund 210 Fahrgäste mit zwei Rollstuhlplätzen, Multifunktionsbereichen und modernen Fahrgastinformationssystemen. Die neue, siebte Wiener Fahrzeuggeneration soll ohne größere Umbauten an Haltestellen, Werkstätten und Betriebsbahnhöfen fahren können. Mit der vollständigen Auslieferung wäre laut Stadträtin Ulli Sima die gesamte Bim-Flotte klimatisiert."],
+   ["Der Zeitplan", "Auf die Markterkundung soll voraussichtlich 2027 ein zweistufiges Ausschreibungsverfahren folgen. Nach der Vergabe werden zwei Vorserienfahrzeuge gebaut und getestet. Die Inbetriebnahme ist für Mitte der 2030er-Jahre vorgesehen. Erst im November wurde der 146. und letzte Flexity-Zug aus der laufenden Bestellung ausgeliefert."],
+   ["Was das für Fahrgäste heißt", "Kurzfristig ändert sich nichts: Die alten Hochflurzüge bleiben noch einige Jahre im Einsatz. Langfristig soll die neue Flotte vor allem barrierefreier und im Sommer angenehmer werden."]
+  ],
+  "sources": [["Wiener Bezirksblatt, 11.12.2026", "https://wienerbezirksblatt.at/wiener-linien-markterkundung/"], ["BIZEPS, Hochflurstraßenbahnen in Wien", "https://www.bizeps.or.at/hochflurstrassenbahnen-in-wien-das-ende-wird-erneut-verschoben/"]],
+  "prompt": "Modern low-floor tram at a stop in Vienna next to an old high-floor red-white tram, Gruenderzeit buildings, overcast winter day, passengers seen from behind."
+ },
+ {
+  "slug": "gemeinderat-budget-debatte-wohnen-soziales",
+  "ressort": "politik",
+  "date": "2026-12-17", "time": "08:30",
+  "desk": "politik-wirtschaft",
+  "title": "Budget-Debatte im Gemeinderat: Streit um Wohnen, Soziales und höhere Gebühren",
+  "lead": "Bis in den späten Abend wurde im Wiener Gemeinderat über das Budget gestritten. Einig sind sich alle beim Ziel leistbares Wohnen, beim Weg dorthin nicht.",
+  "body": [
+   ["", "Der Wiener Gemeinderat hat am Dienstag stundenlang über das Budget debattiert. Die Sitzung wurde um 22.13 Uhr unterbrochen und am Mittwoch fortgesetzt."],
+   ["Wohnen: gleiches Ziel, andere Wege", "Die ÖVP fordert bessere Bedingungen für private Bauträger. Die Grünen wollen mehr geförderten Wohnbau und eine Leerstandsabgabe, Gemeinderat Georg Prack schlug 5.000 geförderte Wohnungen und 2.000 Gemeindewohnungen pro Jahr vor. NEOS-Gemeinderätin Selma Arapovic verwies auf bestehende Förderungen und nannte ein umgebautes Umspannwerk in Ottakring mit 30 Wohnungen als Beispiel. Neue Wohnbauziele wurden nicht beschlossen."],
+   ["Soziales und Gesundheit", "Die Grünen warnten vor Einschnitten bei Pflege, Wohnungslosenhilfe und Armutsbekämpfung. Stadtrat Peter Hacker (SPÖ) kündigte bei Kernleistungen des Fonds Soziales Wien eine Tarifanpassung von bis zu zwei Prozent an. Ambulante Angebote wie Primärversorgungseinheiten sollen ausgebaut werden, die Gesundheitshotline 1450 vermittelt inzwischen auch planbare Hüft- und Knieoperationen."],
+   ["Gebühren und Jahreskarte", "Die FPÖ kritisierte steigende Abgaben und Gebühren, auch die geplante Preiserhöhung der Wiener-Linien-Jahreskarte war Thema. Die Stadtregierung verweist auf nötige Einsparungen und Investitionen."],
+   ["Rechenzentrum in der Seestadt", "Diskutiert wurde auch ein geplantes Rechenzentrum in der Seestadt, für das die Wirtschaftsagentur Wien eine halbe Million Euro beisteuert. Ob und unter welchen Auflagen es umgesetzt wird, ist offen."]
+  ],
+  "sources": [["VIENNA.AT, Was ging im Gemeinderat?", "https://www.vienna.at/was-ging-im-gemeinderat-streit-um-budget-wohnen-und-soziales/11673920"], ["Rathauskorrespondenz, 23. Wiener Gemeinderat", "https://www.ots.at/presseaussendung/OTS_20261216_OTS0172/23-wiener-gemeinderat-21"]],
+  "prompt": "Interior of the Vienna City Hall council chamber (Gemeinderatssitzungssaal) with wooden benches and chandeliers, empty, warm light, wide angle."
+ },
+ {
+  "slug": "advent-wien-tipps-schwarzenbergplatz-spittelberg",
+  "ressort": "kultur-freizeit",
+  "date": "2026-12-17", "time": "07:45",
+  "desk": "kultur-leben",
+  "title": "Advent in Wien: Gratis-Konzerte in allen Bezirken und ein neuer Markt am Schwarzenbergplatz",
+  "lead": "Eine Woche vor Weihnachten ist in Wien noch viel los. Unsere Tipps vom Pop-up-Adventkalender bis zum Wintertainment am Spittelberg.",
+  "body": [
+   ["", "Wer die letzten Adventtage nicht nur am Punschstand verbringen will, findet in Wien noch ein dichtes Programm, vieles davon gratis."],
+   ["Pop-up-Adventkalender der mdw", "Bis 24. Dezember spielen Studierende und Ensembles der Universität für Musik und darstellende Kunst Wien täglich kurze Gratiskonzerte von etwa 40 Minuten, verteilt über alle 23 Bezirke. Gespielt wird an ungewöhnlichen Orten, etwa beim 48er-Tandler, am Hauptbahnhof oder an der Kunsteisbahn Engelmann."],
+   ["Musikalischer Adventkalender", "Noch bis 23. Dezember öffnet sich jeden Tag ein musikalisches Türchen mit insgesamt über 120 Künstlerinnen und Künstlern in kleinen Locations in ganz Wien."],
+   ["Weihnachtszauber am Schwarzenbergplatz", "Erstmals gibt es rund um den Hochstrahlbrunnen einen Adventmarkt mit Lichtinstallationen, Bühnenprogramm und Angeboten für Kinder. Geöffnet ist er bis 26. Dezember."],
+   ["Wintertainment am Spittelberg", "Im Theater am Spittelberg (Spittelberggasse 10, 7. Bezirk) läuft bis 23. Dezember ein Festival aus Musik, Theater, Kabarett und Comedy mit weihnachtlichen Elementen."]
+  ],
+  "sources": [["austria.com, Event-Highlights im Advent 2026", "https://www.austria.com/artikel/wien-event-highlights-im-advent-dezember-2026/10038149"]],
+  "prompt": "Illuminated Hochstrahlbrunnen fountain at Schwarzenbergplatz in Vienna at night with festive light installations and a small Christmas market, visitors seen from behind."
+ }
+]
