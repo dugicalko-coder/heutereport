@@ -15,4 +15,5 @@ Statisches Nachrichtenportal für Wien. Medieninhaber: Digital Denker e.U. Deplo
 2. Pro Meldung ein Eintrag in `gen/news.json` (gleiches Format wie bestehende): slug, ressort (wien, politik, chronik, wirtschaft, bauen-wohnen, kultur-freizeit, gastro, sport), date (YYYY-MM-DD), time (HH:MM, Wiener Zeit), desk (redaktion-wien, politik-wirtschaft, bauen-wohnen, kultur-leben), title, lead, body ([Zwischentitel, Absatz], erster Zwischentitel leer), sources ([Name, URL]), prompt (englische Bildbeschreibung, keine erkennbaren Gesichter, keine Logos). Höchstens eine Meldung pro Tag mit "top": true, bei älteren "top" entfernen.
 3. Eigene Worte, 200–350 Wörter, sachlich, österreichisches Deutsch. Keine erfundenen Personen als Autoren: Byline ist immer ein Ressort, Artikel sind als KI-unterstützt gekennzeichnet.
 4. Fotos: wenn `OPENAI_API_KEY` gesetzt ist, `MODEL=gpt-image-2.6-sunburst python3 -I gen/gen.py public/img jobs.json` mit `[[slug, prompt], ...]` aufrufen, danach auf 1200 px Breite verkleinern (Pillow, JPEG Qualität 80). Ohne Key: Ressort-Foto wird automatisch genutzt.
-5. `python3 -I gen/build.py public/`, interne Links prüfen, committen und auf `main` pushen.
+5. `python3 -I gen/check_news.py` ausführen. Bei Fehlern korrigieren, nie mit Fehlern veröffentlichen.
+6. `python3 -I gen/build.py public/`, interne Links prüfen, committen und auf `main` pushen.

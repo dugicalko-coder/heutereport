@@ -10,6 +10,7 @@ TODAY = "2026-12-17"
 ORG = {
   "name": "Digital Denker e.U.", "owner": "Alminko Dugic", "fn": "FN 512208y",
   "street": "Huttengasse 18-24/3/7", "zip": "1160", "city": "Wien",
+  "mail": "office@digitaldenker.at", "tel": "+43 650 9241652",
 }
 MAPQ = "Huttengasse+18,+1160+Wien"
 
@@ -78,7 +79,7 @@ BEZIRKE = ["Innere Stadt","Leopoldstadt","Landstraße","Wieden","Margareten","Ma
 HOME_FAQ = [
  ("Was ist heutereport.at?", "heutereport.at ist ein unabhängiges Nachrichtenportal für Wien. Wir berichten über die Bezirke, Politik, Chronik, Wirtschaft, Bauen und Wohnen, Kultur, Gastro und Sport."),
  ("Kann ich einen Beitrag oder Hinweis einreichen?", "Ja. Schick uns Hinweise, Termine oder Gastbeiträge über die Kontaktseite. Die Redaktion prüft jede Einsendung vor der Veröffentlichung."),
- ("Kann ich auf heutereport.at werben?", "Ja, wir bieten Banner, gekennzeichnete Kooperationen und Newsletter-Platzierungen für Wiener Unternehmen an. Anfragen bitte über Kontakt."),
+ ("Kann ich auf heutereport.at werben?", "Ja, wir bieten Banner, gekennzeichnete Kooperationen für Wiener Unternehmen an. Anfragen bitte über Kontakt."),
  ("Wie oft erscheinen neue Artikel?", "Täglich. Die Startseite wird laufend aktualisiert, Ratgeber erscheinen mehrmals pro Woche im Bereich Blogs."),
 ]
 
@@ -128,7 +129,7 @@ def page(path, title, desc, body, clean, schemas=(), active=None):
 {sch}
 </head>
 <body>
-<div class="top"><div class="w"><span id="today">Mittwoch, 17. Dezember 2026</span><span>Wien, Österreich</span><span class="sp"></span><a href="{P}index.html#newsletter">Newsletter</a><a href="{P}kontakt.html">Hinweis geben</a></div></div>
+<div class="top"><div class="w"><span id="today"></span><span>Wien, Österreich</span><span class="sp"></span><a href="{P}kontakt.html">Hinweis geben</a></div></div>
 <header class="mast"><div class="w">
 <a class="logo" href="{P}index.html" aria-label="heutereport.at Startseite"><span class="mk">hr</span><span><b>heute</b>report<i>.at</i></span></a>
 <p class="claim">Nachrichten für Wien. Jeden Tag.</p>
@@ -151,7 +152,9 @@ def page(path, title, desc, body, clean, schemas=(), active=None):
 <p class="copy">Alle Fotos auf heutereport.at sind als Symbolbilder gekennzeichnet und mit KI (ChatGPT) erstellt.<br>© 2026 heutereport.at · Medieninhaber: {ORG["name"]}, Wien</p>
 </div></footer>
 <script>{{const d=new Date(),el=document.getElementById('today');if(el)el.textContent=d.toLocaleDateString('de-AT',{{weekday:'long',day:'numeric',month:'long',year:'numeric'}});
-for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('submit',e=>{{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Danke! In der Live-Version kommt jetzt die Bestätigungs-Mail.';f.reset()}})}}</script>
+const f=document.querySelector('form[data-mail]');if(f)f.addEventListener('submit',e=>{{e.preventDefault();const v=i=>document.getElementById(i).value.trim();
+location.href='mailto:{ORG["mail"]}?subject='+encodeURIComponent('heutereport.at: '+v('ct'))+'&body='+encodeURIComponent(v('cx')+'\\r\\n\\r\\n'+v('cn')+'\\r\\n'+v('cm'));
+f.querySelector('.msg').textContent='Dein E-Mail-Programm öffnet sich mit der fertigen Nachricht. Bitte dort auf Senden klicken.'}})}}</script>
 </body></html>'''
     fp = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(fp), exist_ok=True)
@@ -189,8 +192,6 @@ def home():
 <section class="band"><div class="w"><h2 class="sec">Wien erleben</h2><div class="grid">{frei}</div></div></section>
 <section class="w"><h2 class="sec"><a href="wien/bezirke.html">Nachrichten aus deinem Bezirk</a></h2><nav class="pills">{bez}</nav></section>
 <section class="w"><h2 class="sec">Gesucht auf heutereport.at</h2><nav class="pills alt">{subs}</nav></section>
-<section class="nl" id="newsletter"><div class="w nlg"><div><h2>Der Wien-Report am Morgen</h2><p>Die wichtigsten Nachrichten aus Wien, jeden Werktag um 7 Uhr in deinem Postfach. Kostenlos und jederzeit abbestellbar.</p></div>
-<form data-nl><label for="nlmail">E-Mail-Adresse</label><div class="row"><input id="nlmail" type="email" required placeholder="name@beispiel.at"><button>Anmelden</button></div><p class="msg" aria-live="polite"></p></form></div></section>
 <section class="w narrow"><h2 class="sec">Häufige Fragen</h2>{faq_html(HOME_FAQ)}</section>
 '''
     sch = [
@@ -278,7 +279,7 @@ def static():
     mapblock = f'''<div class="map"><iframe title="Karte: {ORG["street"]}, {ORG["zip"]} Wien" src="https://www.google.com/maps?q={MAPQ}&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 <div class="mapfb"><b>{ORG["name"]}</b><br>{ORG["street"]}<br>{ORG["zip"]} {ORG["city"]}<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination={MAPQ}">Route in Google Maps planen</a></div></div>'''
     body = f'''<section class="rhead" style="--c:#1f3cff"><div class="w">{crumb_html([("Startseite","index.html"),("Kontakt","kontakt.html")],P)}<h1>Kontakt &amp; Anfahrt</h1><p>Hinweis, Termin, Gastbeitrag oder Werbeanfrage? Schreib der Redaktion.</p></div></section>
-<section class="w two"><div><form data-nl class="cform"><label for="cn">Name</label><input id="cn" required><label for="cm">E-Mail</label><input id="cm" type="email" required><label for="ct">Anliegen</label><select id="ct"><option>Hinweis an die Redaktion</option><option>Termin / Veranstaltung</option><option>Gastbeitrag einreichen</option><option>Werbung &amp; Kooperation</option></select><label for="cx">Nachricht</label><textarea id="cx" rows="6" required></textarea><button>Absenden</button><p class="msg" aria-live="polite"></p></form></div>
+<section class="w two"><div><form data-mail class="cform"><label for="cn">Name</label><input id="cn" required><label for="cm">E-Mail</label><input id="cm" type="email" required><label for="ct">Anliegen</label><select id="ct"><option>Hinweis an die Redaktion</option><option>Termin / Veranstaltung</option><option>Gastbeitrag einreichen</option><option>Werbung &amp; Kooperation</option></select><label for="cx">Nachricht</label><textarea id="cx" rows="6" required></textarea><button>E-Mail öffnen</button><p class="msg" aria-live="polite"></p><p class="note">Oder direkt: <a href="mailto:{ORG["mail"]}">{ORG["mail"]}</a></p></form></div>
 <div>{mapblock}<p class="note">Redaktionsadresse laut Impressum. Öffentlich erreichbar mit U3 Ottakring und Linie 46.</p></div></section>'''
     page("kontakt.html","Kontakt & Anfahrt | heutereport.at","Kontakt zur Redaktion von heutereport.at in Wien-Ottakring: Hinweise, Termine, Gastbeiträge und Werbung.", body, "/kontakt",
          [{"@context":"https://schema.org","@type":"ContactPage","name":"Kontakt heutereport.at","url":SITE+"/kontakt"}])
@@ -286,8 +287,8 @@ def static():
     body = f'''<section class="rhead" style="--c:#111"><div class="w">{crumb_html([("Startseite","index.html"),("Impressum","impressum.html")],P)}<h1>Impressum</h1><p>Angaben gemäß § 5 ECG, § 25 MedienG und § 14 UGB.</p></div></section>
 <section class="w narrow legal">
 <h2>Medieninhaber und Herausgeber</h2><p><b>{ORG["name"]}</b><br>Inhaber: {ORG["owner"]}<br>{ORG["street"]}<br>{ORG["zip"]} {ORG["city"]}, Österreich</p>
-<h2>Unternehmensdaten</h2><p>Rechtsform: eingetragenes Einzelunternehmen<br>Firmenbuchnummer: {ORG["fn"]}<br>Firmenbuchgericht: Handelsgericht Wien<br>UID-Nummer: <mark>wird ergänzt</mark><br>Mitglied der Wirtschaftskammer Wien</p>
-<h2>Kontakt</h2><p>E-Mail: <mark>wird ergänzt</mark><br>Telefon: <mark>wird ergänzt</mark></p>
+<h2>Unternehmensdaten</h2><p>Rechtsform: eingetragenes Einzelunternehmen<br>Firmenbuchnummer: {ORG["fn"]}<br>Firmenbuchgericht: Handelsgericht Wien<br>UID-Nummer: auf Anfrage<br>Mitglied der Wirtschaftskammer Wien</p>
+<h2>Kontakt</h2><p>E-Mail: <a href="mailto:{ORG["mail"]}">{ORG["mail"]}</a><br>Telefon: <a href="tel:{ORG["tel"].replace(" ","")}">{ORG["tel"]}</a></p>
 <h2>Blattlinie (§ 25 Abs. 4 MedienG)</h2><p>heutereport.at ist ein unabhängiges Online-Nachrichtenportal mit Schwerpunkt Wien. Es informiert über lokale Politik, Chronik, Wirtschaft, Bauen und Wohnen, Kultur, Gastronomie und Sport. Bezahlte Inhalte werden als „Anzeige“ oder „Werbung“ gekennzeichnet.</p>
 <h2>Haftung für Inhalte und Links</h2><p>Die Inhalte wurden mit größter Sorgfalt erstellt. Für Richtigkeit, Vollständigkeit und Aktualität wird keine Gewähr übernommen. Für Inhalte verlinkter externer Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
 <h2>Online-Streitbeilegung</h2><p>Verbraucher können Beschwerden an die Online-Streitbeilegungsplattform der EU richten: <a href="https://ec.europa.eu/consumers/odr">ec.europa.eu/consumers/odr</a>.</p>
@@ -296,11 +297,10 @@ def static():
 
     body = f'''<section class="rhead" style="--c:#111"><div class="w">{crumb_html([("Startseite","index.html"),("Datenschutz","datenschutz.html")],P)}<h1>Datenschutzerklärung</h1><p>Wie heutereport.at mit deinen Daten umgeht.</p></div></section>
 <section class="w narrow legal"><h2>Verantwortlicher</h2><p>{ORG["name"]}, {ORG["street"]}, {ORG["zip"]} Wien.</p>
-<h2>Zugriffsdaten</h2><p>Beim Aufruf der Website verarbeitet der Webserver technisch notwendige Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite) zur Bereitstellung und Sicherheit (Art. 6 Abs. 1 lit. f DSGVO).</p>
-<h2>Kontaktformular und Newsletter</h2><p>Angaben aus dem Kontaktformular verwenden wir nur zur Bearbeitung der Anfrage. Für den Newsletter speichern wir deine E-Mail-Adresse nach Bestätigung (Double-Opt-in), Abmeldung jederzeit möglich.</p>
+<h2>Hosting und Zugriffsdaten</h2><p>Die Website wird bei Vercel Inc. (USA) gehostet. Beim Aufruf der Website verarbeitet der Webserver technisch notwendige Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite) zur Bereitstellung und Sicherheit (Art. 6 Abs. 1 lit. f DSGVO).</p>
+<h2>Kontaktformular</h2><p>Das Kontaktformular öffnet dein E-Mail-Programm mit einer vorbereiteten Nachricht an uns. Die Website selbst speichert die Eingaben nicht. Angaben aus deiner E-Mail verwenden wir nur zur Bearbeitung der Anfrage.</p>
 <h2>Google Maps</h2><p>Auf der Kontaktseite ist eine Karte von Google Maps eingebunden. Dabei können Daten an Google übertragen werden. Details in der Datenschutzerklärung von Google.</p>
-<h2>Deine Rechte</h2><p>Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Beschwerden an die Österreichische Datenschutzbehörde.</p>
-<p class="note">Vorlage: vor Livegang an eingesetzte Dienste (Hosting, Analyse, Werbung) anpassen.</p></section>'''
+<h2>Deine Rechte</h2><p>Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Beschwerden an die Österreichische Datenschutzbehörde.</p></section>'''
     page("datenschutz.html","Datenschutz | heutereport.at","Datenschutzerklärung von heutereport.at.", body, "/datenschutz")
 
     body = f'''<section class="rhead" style="--c:#1f3cff"><div class="w">{crumb_html([("Startseite","index.html"),("Über uns","ueber-uns.html")],P)}<h1>Über heutereport.at</h1><p>Nachrichten für Wien. Jeden Tag.</p></div></section>

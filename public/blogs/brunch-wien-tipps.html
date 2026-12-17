@@ -17,7 +17,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Brunch in Wien: So findest du das richtige Lokal fürs Wochenende", "description": "Vom Kaffeehausfrühstück bis Bowl und Eggs Benedict: Was ein guter Brunch in Wien kostet und wann man reservieren sollte.", "datePublished": "2026-12-12T08:00:00+01:00", "dateModified": "2026-12-12T08:00:00+01:00", "author": {"@type": "Organization", "name": "Ressort Kultur & Leben", "url": "https://heutereport.at/redaktion"}, "publisher": {"@type": "NewsMediaOrganization", "name": "heutereport.at", "url": "https://heutereport.at/", "logo": {"@type": "ImageObject", "url": "https://heutereport.at/logo.png"}}, "mainEntityOfPage": "https://heutereport.at/blogs/brunch-wien-tipps", "articleSection": "Gastro", "keywords": "brunch wien, frühstück wien, brunch wien wochenende", "inLanguage": "de-AT", "image": ["https://heutereport.at/img/brunch-wien-tipps.jpg"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://heutereport.at/"}, {"@type": "ListItem", "position": 2, "name": "Blogs", "item": "https://heutereport.at/blogs"}, {"@type": "ListItem", "position": 3, "name": "Brunch in Wien: So findest du das richtige Lokal fürs Wochenende", "item": "https://heutereport.at/blogs/brunch-wien-tipps"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Gibt es veganen Brunch in Wien?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, viele Lokale bieten vegane Optionen an, einige Adressen sind komplett pflanzlich."}}]}</script>
 </head>
 <body>
-<div class="top"><div class="w"><span id="today">Mittwoch, 17. Dezember 2026</span><span>Wien, Österreich</span><span class="sp"></span><a href="../index.html#newsletter">Newsletter</a><a href="../kontakt.html">Hinweis geben</a></div></div>
+<div class="top"><div class="w"><span id="today"></span><span>Wien, Österreich</span><span class="sp"></span><a href="../kontakt.html">Hinweis geben</a></div></div>
 <header class="mast"><div class="w">
 <a class="logo" href="../index.html" aria-label="heutereport.at Startseite"><span class="mk">hr</span><span><b>heute</b>report<i>.at</i></span></a>
 <p class="claim">Nachrichten für Wien. Jeden Tag.</p>
@@ -52,5 +52,7 @@
 <p class="copy">Alle Fotos auf heutereport.at sind als Symbolbilder gekennzeichnet und mit KI (ChatGPT) erstellt.<br>© 2026 heutereport.at · Medieninhaber: Digital Denker e.U., Wien</p>
 </div></footer>
 <script>{const d=new Date(),el=document.getElementById('today');if(el)el.textContent=d.toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-for(const f of document.querySelectorAll('form[data-nl]'))f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('.msg');if(m)m.textContent='Danke! In der Live-Version kommt jetzt die Bestätigungs-Mail.';f.reset()})}</script>
+const f=document.querySelector('form[data-mail]');if(f)f.addEventListener('submit',e=>{e.preventDefault();const v=i=>document.getElementById(i).value.trim();
+location.href='mailto:office@digitaldenker.at?subject='+encodeURIComponent('heutereport.at: '+v('ct'))+'&body='+encodeURIComponent(v('cx')+'\r\n\r\n'+v('cn')+'\r\n'+v('cm'));
+f.querySelector('.msg').textContent='Dein E-Mail-Programm öffnet sich mit der fertigen Nachricht. Bitte dort auf Senden klicken.'})}</script>
 </body></html>
