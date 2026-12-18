@@ -1,69 +1,273 @@
 [
  {
-  "slug": "wetter-wien-mild-vor-weihnachten-kaum-schnee",
-  "ressort": "chronik",
-  "date": "2026-12-17", "time": "11:40",
+  "slug": "altkleidercontainer-verbot-wien-2027",
+  "ressort": "wien",
+  "date": "2026-12-18",
+  "time": "06:50",
   "desk": "redaktion-wien",
   "top": true,
+  "title": "Aus für Altkleidercontainer: Wien verbietet die Sammelboxen auf der Straße ab 2027",
+  "lead": "Ab 1. Jänner 2027 dürfen im öffentlichen Raum keine Altkleidercontainer mehr stehen. Gut erhaltene Kleidung nimmt künftig vor allem die 48er auf ihren Mistplätzen entgegen.",
+  "body": [
+   [
+    "",
+    "Die Stadt Wien stellt die Sammlung von Altkleidern neu auf. Eine ortspolizeiliche Verordnung verbietet ab 1. Jänner 2027 das Aufstellen und Betreiben von Altkleidercontainern im öffentlichen Raum. Betroffen sind rund 2.200 derzeit behördlich genehmigte Standorte. Die Betreiber müssen ihre Container bis Ende Februar abbauen."
+   ],
+   [
+    "Was nach der Frist passiert",
+    "Steht ab 1. März noch ein Container auf der Straße, lässt ihn die Stadt durch die MA 48 entfernen. Die Kosten für Abtransport und Lagerung trägt der Verursacher. Kontrolliert wird das Verbot von der MA 46, pro Übertretung drohen Strafen von bis zu 700 Euro."
+   ],
+   [
+    "Warum die Stadt eingreift",
+    "Ausgeräumte Container, verstreute Kleidung und illegal abgestellter Müll sorgten laut Stadt seit Jahren für Beschwerden. Allein 2026 gingen über die App „Sag's Wien“ mehr als 800 Meldungen ein, die 48er dokumentierte zuletzt über 1.250 Verunreinigungen innerhalb eines Monats. Die Betreiber seien wiederholt aufgefordert worden, die Missstände zu beheben, ohne Erfolg."
+   ],
+   [
+    "Wohin mit alter Kleidung",
+    "Auf allen 13 Wiener Mistplätzen stehen künftig neue „Gut-Kleider-Boxen“. Zusätzlich baut die 48er die Annahme bei ihren 48er-Tandler-Standorten in Margareten (Siebenbrunnenfeldgasse 3) und in der Donaustadt (Percostraße 2) aus, geöffnet jeweils Mittwoch bis Samstag von 10 bis 18 Uhr. Auch Caritas und Volkshilfe nehmen weiterhin gut erhaltene Kleidung an. Die 48er rechnet mit rund 2.000 Tonnen zusätzlicher Spenden pro Jahr."
+   ],
+   [
+    "Die Regeln für die Abgabe",
+    "Angenommen werden saubere, trockene und tragbare Kleidung, Schuhe und Accessoires in verschlossenen Säcken. Kaputte oder verschmutzte Textilien gehören in den Restmüll. Dort landet derzeit noch viel Brauchbares: Pro Kopf werden jährlich knapp drei Kilo Altkleider getrennt gesammelt, etwa gleich viel tragbare Ware wandert in den Restmüll, insgesamt rund 5.900 Tonnen pro Jahr. Die Verwertungspartner der Stadt sind vertraglich verpflichtet, die Kleidung in Europa zu sortieren."
+   ]
+  ],
+  "sources": [
+   [
+    "Rathauskorrespondenz, 17.12.2026",
+    "https://presse.wien.gv.at/presse/2026/12/17/aus-altkleidern-werden-gutkleider-wien-organisiert-altkleidersammlung-neu"
+   ]
+  ],
+  "prompt": "Neatly folded secondhand clothes and shoes in a donation box at a municipal recycling centre in Vienna, winter daylight, no people, no logos, no text."
+ },
+ {
+  "slug": "austrian-direktfluege-seoul-perth-wien-tourismus",
+  "ressort": "wirtschaft",
+  "date": "2026-12-18",
+  "time": "06:35",
+  "desk": "politik-wirtschaft",
+  "title": "Direktflüge nach Seoul und Perth: Wiener Tourismus hofft auf Gäste aus Fernost und Australien",
+  "lead": "Austrian Airlines plant neue Langstreckenverbindungen von Wien nach Südkorea und Westaustralien. Stadt und WienTourismus sehen darin Rückenwind für Hotellerie, Gastronomie und Handel.",
+  "body": [
+   [
+    "",
+    "Austrian Airlines plant Direktflüge von Wien nach Seoul und nach Perth. Vizebürgermeisterin Barbara Novak und WienTourismus-Direktor Norbert Kettner haben die Pläne in einer Aussendung der Stadt begrüßt. Beide Verbindungen gelten als Impuls für den Tourismusstandort Wien."
+   ],
+   [
+    "Südkorea als wachsender Markt",
+    "Südkorea ist für Wien bereits ein relevanter Herkunftsmarkt. 2025 verzeichnete die Stadt rund 232.000 Übernachtungen von Gästen aus Südkorea, etwa sieben Prozent mehr als im Jahr davor. Der Übernachtungsumsatz aus diesem Markt lag bei 17,5 Millionen Euro, ein Plus von acht Prozent. WienTourismus bearbeitet Südkorea seit 2014 gezielt, im Bereich der Incentive-Reisen bereits seit Mitte der 1980er-Jahre. Als kulturelles Bindeglied nennt die Stadt unter anderem den Film „Before Sunrise“, zu dessen Drehorten es in der Wien-App ivie einen eigenen Spaziergang gibt."
+   ],
+   [
+    "Neues Tor nach Westaustralien",
+    "Mit Perth wird erstmals Westaustralien direkt an Wien angebunden. WienTourismus sieht Potenzial vor allem im qualitätsorientierten Städtetourismus und bei längeren Aufenthalten, die bei Gästen aus Übersee typisch sind."
+   ],
+   [
+    "Wertschöpfung statt Masse",
+    "Profitieren sollen laut Stadt nicht nur Hotels, sondern auch Gastronomie, Handel und Kulturbetriebe. Kettner verweist auf die Tourismusstrategie „Optimum Tourism“, die nicht auf Wachstum um jeden Preis setzt, sondern auf möglichst hohe Wertschöpfung pro Gast."
+   ],
+   [
+    "Forderung an den Bund",
+    "Novak verbindet die Neuigkeit mit einer politischen Forderung: Der Bund solle die Flugabgabe abschaffen, um die Wettbewerbsfähigkeit des Flughafens Wien und der heimischen Luftfahrt zu stärken. Konkrete Starttermine und Frequenzen der neuen Routen nennt die Aussendung nicht."
+   ]
+  ],
+  "sources": [
+   [
+    "Rathauskorrespondenz, 17.12.2026",
+    "https://presse.wien.gv.at/presse/2026/12/17/neue-austrian-direktfluege-nach-seoul-und-perth-wientourismus-begruesst-wichtige-impulse-fuer-den-tourismusstandort"
+   ]
+  ],
+  "prompt": "Long-haul passenger jet without livery or logos taking off at dusk from an airport near Vienna, wide shot, soft winter light, no people, no text."
+ },
+ {
+  "slug": "der-kleine-prinz-familienoper-musiktheater-an-der-wien",
+  "ressort": "kultur-freizeit",
+  "date": "2026-12-18",
+  "time": "06:20",
+  "desk": "kultur-leben",
+  "title": "„Der kleine Prinz“ als Familienoper: Premiere heute im MusikTheater an der Wien",
+  "lead": "Pierangelo Valtinonis knapp einstündige Oper nach Saint-Exupéry richtet sich an Kinder ab sechs Jahren und Erwachsene. Bis 28. Dezember gibt es zwölf Vorstellungen.",
+  "body": [
+   [
+    "",
+    "Pünktlich zu den Weihnachtsferien bringt das MusikTheater an der Wien „Der kleine Prinz“ auf die Bühne. Die Familienoper in einem Akt des italienischen Komponisten Pierangelo Valtinoni basiert auf der berühmten Erzählung von Antoine de Saint-Exupéry. Premiere ist am Freitag, 18. Dezember, mit zwei Vorstellungen um 16 und 18 Uhr."
+   ],
+   [
+    "Ein Auftragswerk der Scala",
+    "Valtinoni schrieb das knapp einstündige Stück 2022 im Auftrag der Mailänder Scala. Empfohlen wird die Oper für Kinder ab sechs Jahren, sie ist aber ausdrücklich auch für Erwachsene gedacht. Die kurze Spieldauer macht sie zu einem niederschwelligen Einstieg ins Musiktheater."
+   ],
+   [
+    "Das Team",
+    "Die Titelrolle singt Eva Zalenga. Am Pult der Wiener Symphoniker steht Gábor Kali, Regie führt Louisa Muller, die damit erstmals in Wien inszeniert. Mit dabei sind außerdem die Gumpoldskirchner Spatzen unter der Leitung von Katja Kalmar."
+   ],
+   [
+    "Spieltermine",
+    "Gespielt wird im MusikTheater an der Wien an der Linken Wienzeile 6 im 6. Bezirk. Nach der Premiere folgen Vorstellungen am Samstag, 19. Dezember (14 und 16 Uhr), Montag, 21. Dezember, und Dienstag, 22. Dezember (jeweils 10 und 12 Uhr), Sonntag, 27. Dezember (14 und 16 Uhr), sowie Montag, 28. Dezember (17 und 19 Uhr). Die Vormittagstermine eignen sich auch für Schulklassen vor Ferienbeginn."
+   ],
+   [
+    "Tickets",
+    "Karten gibt es an den Tageskassen von Ronacher, Raimund Theater und Theater an der Wien, online über theater-wien.at und wien-ticket.at, telefonisch beim Wien-Ticket-Callcenter unter 01/588 85 sowie beim Wien-Ticket-Pavillon neben der Staatsoper. Preise nennt die Aussendung nicht."
+   ]
+  ],
+  "sources": [
+   [
+    "Rathauskorrespondenz, 17.12.2026",
+    "https://presse.wien.gv.at/presse/2026/12/17/der-kleine-prinz-ab-18-dezember-im-musiktheater-an-der-wien"
+   ]
+  ],
+  "prompt": "Empty historic Viennese theatre stage with a small golden planet prop, a single rose under a glass dome and a starry painted backdrop, warm stage lighting, no people, no text."
+ },
+ {
+  "slug": "wetter-wien-mild-vor-weihnachten-kaum-schnee",
+  "ressort": "chronik",
+  "date": "2026-12-17",
+  "time": "11:40",
+  "desk": "redaktion-wien",
   "title": "Wetter in Wien: Bis zu 14 Grad am Wochenende, weiße Weihnachten unwahrscheinlich",
   "lead": "Nach einem grauen Donnerstag wird es in Wien deutlich milder. Die Chance auf Schnee zu Weihnachten liegt laut Prognosen bei rund 15 Prozent.",
   "body": [
-   ["", "Der Donnerstag zeigt sich in Wien grau und kühl: Hochnebel, Tiefstwerte um 0 bis 1 Grad und Höchstwerte von nur 2 bis 4 Grad. Niederschlag ist kaum zu erwarten."],
-   ["Deutlich milder zum Wochenende", "Schon am Freitag steigen die Temperaturen spürbar, je nach Modell auf 8 bis 10 Grad. Am Samstag sind rund 12 Grad möglich, am Sonntag sogar 12 bis 14 Grad. Gegen Sonntagabend steigt die Regenwahrscheinlichkeit."],
-   ["Und zu Weihnachten?", "Zu Beginn der Weihnachtswoche soll es schrittweise abkühlen. Für den Heiligen Abend werden derzeit etwa 6 Grad prognostiziert, für den Christtag rund 5 Grad. Eine geschlossene Schneedecke in der Innenstadt gilt als eher unwahrscheinlich: Für die Messstation Hohe Warte wird die Chance auf weiße Weihnachten mit rund 15 Prozent angegeben."],
-   ["In den Bergen sieht es besser aus", "Wer unbedingt Schnee will, muss in die Berge: In hohen Alpenlagen gelten weiße Weihnachten laut Meteorologen als praktisch sicher. Im Arlberggebiet lagen Mitte Dezember bereits mehr als 40 Zentimeter Schnee."]
+   [
+    "",
+    "Der Donnerstag zeigt sich in Wien grau und kühl: Hochnebel, Tiefstwerte um 0 bis 1 Grad und Höchstwerte von nur 2 bis 4 Grad. Niederschlag ist kaum zu erwarten."
+   ],
+   [
+    "Deutlich milder zum Wochenende",
+    "Schon am Freitag steigen die Temperaturen spürbar, je nach Modell auf 8 bis 10 Grad. Am Samstag sind rund 12 Grad möglich, am Sonntag sogar 12 bis 14 Grad. Gegen Sonntagabend steigt die Regenwahrscheinlichkeit."
+   ],
+   [
+    "Und zu Weihnachten?",
+    "Zu Beginn der Weihnachtswoche soll es schrittweise abkühlen. Für den Heiligen Abend werden derzeit etwa 6 Grad prognostiziert, für den Christtag rund 5 Grad. Eine geschlossene Schneedecke in der Innenstadt gilt als eher unwahrscheinlich: Für die Messstation Hohe Warte wird die Chance auf weiße Weihnachten mit rund 15 Prozent angegeben."
+   ],
+   [
+    "In den Bergen sieht es besser aus",
+    "Wer unbedingt Schnee will, muss in die Berge: In hohen Alpenlagen gelten weiße Weihnachten laut Meteorologen als praktisch sicher. Im Arlberggebiet lagen Mitte Dezember bereits mehr als 40 Zentimeter Schnee."
+   ]
   ],
-  "sources": [["wientoday.at, Wetter Wien 17. Dezember", "https://wientoday.at/wetter-wien-heute-17-dezember-schnee-zu-weihnachten/"], ["meinbezirk.at, Wetter Donnerstag", "https://www.meinbezirk.at/wien/c-lokales/der-donnerstag-bringt-nebel-nieselregen-und-niedrige-temperaturen_a9077329"]],
+  "sources": [
+   [
+    "wientoday.at, Wetter Wien 17. Dezember",
+    "https://wientoday.at/wetter-wien-heute-17-dezember-schnee-zu-weihnachten/"
+   ],
+   [
+    "meinbezirk.at, Wetter Donnerstag",
+    "https://www.meinbezirk.at/wien/c-lokales/der-donnerstag-bringt-nebel-nieselregen-und-niedrige-temperaturen_a9077329"
+   ]
+  ],
   "prompt": "Foggy grey December morning in Vienna, view along the Ringstrasse with bare trees, a red-white tram in the distance, pedestrians with umbrellas seen from behind, wet pavement."
  },
  {
   "slug": "wiener-linien-160-neue-niederflur-strassenbahnen",
   "ressort": "wien",
-  "date": "2026-12-17", "time": "09:15",
+  "date": "2026-12-17",
+  "time": "09:15",
   "desk": "redaktion-wien",
   "title": "Wiener Linien suchen 160 neue Straßenbahnen: Ende der alten Hochflur-Bims in Sicht",
   "lead": "Mit einer europaweiten Markterkundung starten Stadt und Wiener Linien die Suche nach der nächsten Bim-Generation. In Betrieb gehen sollen die neuen Züge Mitte der 2030er-Jahre.",
   "body": [
-   ["", "Die Stadt Wien und die Wiener Linien haben im Dezember eine europaweite Markterkundung für rund 160 neue Niederflur-Straßenbahnen gestartet. Die Fahrzeuge sollen die etwa 45 Jahre alten Hochflur-Garnituren vom Typ E2 sowie die erste Generation der ULF-Züge ersetzen."],
-   ["Platz für rund 210 Fahrgäste", "Geplant sind Züge für rund 210 Fahrgäste mit zwei Rollstuhlplätzen, Multifunktionsbereichen und modernen Fahrgastinformationssystemen. Die neue, siebte Wiener Fahrzeuggeneration soll ohne größere Umbauten an Haltestellen, Werkstätten und Betriebsbahnhöfen fahren können. Mit der vollständigen Auslieferung wäre laut Stadträtin Ulli Sima die gesamte Bim-Flotte klimatisiert."],
-   ["Der Zeitplan", "Auf die Markterkundung soll voraussichtlich 2027 ein zweistufiges Ausschreibungsverfahren folgen. Nach der Vergabe werden zwei Vorserienfahrzeuge gebaut und getestet. Die Inbetriebnahme ist für Mitte der 2030er-Jahre vorgesehen. Erst im November wurde der 146. und letzte Flexity-Zug aus der laufenden Bestellung ausgeliefert."],
-   ["Was das für Fahrgäste heißt", "Kurzfristig ändert sich nichts: Die alten Hochflurzüge bleiben noch einige Jahre im Einsatz. Langfristig soll die neue Flotte vor allem barrierefreier und im Sommer angenehmer werden."]
+   [
+    "",
+    "Die Stadt Wien und die Wiener Linien haben im Dezember eine europaweite Markterkundung für rund 160 neue Niederflur-Straßenbahnen gestartet. Die Fahrzeuge sollen die etwa 45 Jahre alten Hochflur-Garnituren vom Typ E2 sowie die erste Generation der ULF-Züge ersetzen."
+   ],
+   [
+    "Platz für rund 210 Fahrgäste",
+    "Geplant sind Züge für rund 210 Fahrgäste mit zwei Rollstuhlplätzen, Multifunktionsbereichen und modernen Fahrgastinformationssystemen. Die neue, siebte Wiener Fahrzeuggeneration soll ohne größere Umbauten an Haltestellen, Werkstätten und Betriebsbahnhöfen fahren können. Mit der vollständigen Auslieferung wäre laut Stadträtin Ulli Sima die gesamte Bim-Flotte klimatisiert."
+   ],
+   [
+    "Der Zeitplan",
+    "Auf die Markterkundung soll voraussichtlich 2027 ein zweistufiges Ausschreibungsverfahren folgen. Nach der Vergabe werden zwei Vorserienfahrzeuge gebaut und getestet. Die Inbetriebnahme ist für Mitte der 2030er-Jahre vorgesehen. Erst im November wurde der 146. und letzte Flexity-Zug aus der laufenden Bestellung ausgeliefert."
+   ],
+   [
+    "Was das für Fahrgäste heißt",
+    "Kurzfristig ändert sich nichts: Die alten Hochflurzüge bleiben noch einige Jahre im Einsatz. Langfristig soll die neue Flotte vor allem barrierefreier und im Sommer angenehmer werden."
+   ]
   ],
-  "sources": [["Wiener Bezirksblatt, 11.12.2026", "https://wienerbezirksblatt.at/wiener-linien-markterkundung/"], ["BIZEPS, Hochflurstraßenbahnen in Wien", "https://www.bizeps.or.at/hochflurstrassenbahnen-in-wien-das-ende-wird-erneut-verschoben/"]],
+  "sources": [
+   [
+    "Wiener Bezirksblatt, 11.12.2026",
+    "https://wienerbezirksblatt.at/wiener-linien-markterkundung/"
+   ],
+   [
+    "BIZEPS, Hochflurstraßenbahnen in Wien",
+    "https://www.bizeps.or.at/hochflurstrassenbahnen-in-wien-das-ende-wird-erneut-verschoben/"
+   ]
+  ],
   "prompt": "Modern low-floor tram at a stop in Vienna next to an old high-floor red-white tram, Gruenderzeit buildings, overcast winter day, passengers seen from behind."
  },
  {
   "slug": "gemeinderat-budget-debatte-wohnen-soziales",
   "ressort": "politik",
-  "date": "2026-12-17", "time": "08:30",
+  "date": "2026-12-17",
+  "time": "08:30",
   "desk": "politik-wirtschaft",
   "title": "Budget-Debatte im Gemeinderat: Streit um Wohnen, Soziales und höhere Gebühren",
   "lead": "Bis in den späten Abend wurde im Wiener Gemeinderat über das Budget gestritten. Einig sind sich alle beim Ziel leistbares Wohnen, beim Weg dorthin nicht.",
   "body": [
-   ["", "Der Wiener Gemeinderat hat am Dienstag stundenlang über das Budget debattiert. Die Sitzung wurde um 22.13 Uhr unterbrochen und am Mittwoch fortgesetzt."],
-   ["Wohnen: gleiches Ziel, andere Wege", "Die ÖVP fordert bessere Bedingungen für private Bauträger. Die Grünen wollen mehr geförderten Wohnbau und eine Leerstandsabgabe, Gemeinderat Georg Prack schlug 5.000 geförderte Wohnungen und 2.000 Gemeindewohnungen pro Jahr vor. NEOS-Gemeinderätin Selma Arapovic verwies auf bestehende Förderungen und nannte ein umgebautes Umspannwerk in Ottakring mit 30 Wohnungen als Beispiel. Neue Wohnbauziele wurden nicht beschlossen."],
-   ["Soziales und Gesundheit", "Die Grünen warnten vor Einschnitten bei Pflege, Wohnungslosenhilfe und Armutsbekämpfung. Stadtrat Peter Hacker (SPÖ) kündigte bei Kernleistungen des Fonds Soziales Wien eine Tarifanpassung von bis zu zwei Prozent an. Ambulante Angebote wie Primärversorgungseinheiten sollen ausgebaut werden, die Gesundheitshotline 1450 vermittelt inzwischen auch planbare Hüft- und Knieoperationen."],
-   ["Gebühren und Jahreskarte", "Die FPÖ kritisierte steigende Abgaben und Gebühren, auch die geplante Preiserhöhung der Wiener-Linien-Jahreskarte war Thema. Die Stadtregierung verweist auf nötige Einsparungen und Investitionen."],
-   ["Rechenzentrum in der Seestadt", "Diskutiert wurde auch ein geplantes Rechenzentrum in der Seestadt, für das die Wirtschaftsagentur Wien eine halbe Million Euro beisteuert. Ob und unter welchen Auflagen es umgesetzt wird, ist offen."]
+   [
+    "",
+    "Der Wiener Gemeinderat hat am Dienstag stundenlang über das Budget debattiert. Die Sitzung wurde um 22.13 Uhr unterbrochen und am Mittwoch fortgesetzt."
+   ],
+   [
+    "Wohnen: gleiches Ziel, andere Wege",
+    "Die ÖVP fordert bessere Bedingungen für private Bauträger. Die Grünen wollen mehr geförderten Wohnbau und eine Leerstandsabgabe, Gemeinderat Georg Prack schlug 5.000 geförderte Wohnungen und 2.000 Gemeindewohnungen pro Jahr vor. NEOS-Gemeinderätin Selma Arapovic verwies auf bestehende Förderungen und nannte ein umgebautes Umspannwerk in Ottakring mit 30 Wohnungen als Beispiel. Neue Wohnbauziele wurden nicht beschlossen."
+   ],
+   [
+    "Soziales und Gesundheit",
+    "Die Grünen warnten vor Einschnitten bei Pflege, Wohnungslosenhilfe und Armutsbekämpfung. Stadtrat Peter Hacker (SPÖ) kündigte bei Kernleistungen des Fonds Soziales Wien eine Tarifanpassung von bis zu zwei Prozent an. Ambulante Angebote wie Primärversorgungseinheiten sollen ausgebaut werden, die Gesundheitshotline 1450 vermittelt inzwischen auch planbare Hüft- und Knieoperationen."
+   ],
+   [
+    "Gebühren und Jahreskarte",
+    "Die FPÖ kritisierte steigende Abgaben und Gebühren, auch die geplante Preiserhöhung der Wiener-Linien-Jahreskarte war Thema. Die Stadtregierung verweist auf nötige Einsparungen und Investitionen."
+   ],
+   [
+    "Rechenzentrum in der Seestadt",
+    "Diskutiert wurde auch ein geplantes Rechenzentrum in der Seestadt, für das die Wirtschaftsagentur Wien eine halbe Million Euro beisteuert. Ob und unter welchen Auflagen es umgesetzt wird, ist offen."
+   ]
   ],
-  "sources": [["VIENNA.AT, Was ging im Gemeinderat?", "https://www.vienna.at/was-ging-im-gemeinderat-streit-um-budget-wohnen-und-soziales/11673920"], ["Rathauskorrespondenz, 23. Wiener Gemeinderat", "https://www.ots.at/presseaussendung/OTS_20261216_OTS0172/23-wiener-gemeinderat-21"]],
+  "sources": [
+   [
+    "VIENNA.AT, Was ging im Gemeinderat?",
+    "https://www.vienna.at/was-ging-im-gemeinderat-streit-um-budget-wohnen-und-soziales/11673920"
+   ],
+   [
+    "Rathauskorrespondenz, 23. Wiener Gemeinderat",
+    "https://www.ots.at/presseaussendung/OTS_20261216_OTS0172/23-wiener-gemeinderat-21"
+   ]
+  ],
   "prompt": "Interior of the Vienna City Hall council chamber (Gemeinderatssitzungssaal) with wooden benches and chandeliers, empty, warm light, wide angle."
  },
  {
   "slug": "advent-wien-tipps-schwarzenbergplatz-spittelberg",
   "ressort": "kultur-freizeit",
-  "date": "2026-12-17", "time": "07:45",
+  "date": "2026-12-17",
+  "time": "07:45",
   "desk": "kultur-leben",
   "title": "Advent in Wien: Gratis-Konzerte in allen Bezirken und ein neuer Markt am Schwarzenbergplatz",
   "lead": "Eine Woche vor Weihnachten ist in Wien noch viel los. Unsere Tipps vom Pop-up-Adventkalender bis zum Wintertainment am Spittelberg.",
   "body": [
-   ["", "Wer die letzten Adventtage nicht nur am Punschstand verbringen will, findet in Wien noch ein dichtes Programm, vieles davon gratis."],
-   ["Pop-up-Adventkalender der mdw", "Bis 24. Dezember spielen Studierende und Ensembles der Universität für Musik und darstellende Kunst Wien täglich kurze Gratiskonzerte von etwa 40 Minuten, verteilt über alle 23 Bezirke. Gespielt wird an ungewöhnlichen Orten, etwa beim 48er-Tandler, am Hauptbahnhof oder an der Kunsteisbahn Engelmann."],
-   ["Musikalischer Adventkalender", "Noch bis 23. Dezember öffnet sich jeden Tag ein musikalisches Türchen mit insgesamt über 120 Künstlerinnen und Künstlern in kleinen Locations in ganz Wien."],
-   ["Weihnachtszauber am Schwarzenbergplatz", "Erstmals gibt es rund um den Hochstrahlbrunnen einen Adventmarkt mit Lichtinstallationen, Bühnenprogramm und Angeboten für Kinder. Geöffnet ist er bis 26. Dezember."],
-   ["Wintertainment am Spittelberg", "Im Theater am Spittelberg (Spittelberggasse 10, 7. Bezirk) läuft bis 23. Dezember ein Festival aus Musik, Theater, Kabarett und Comedy mit weihnachtlichen Elementen."]
+   [
+    "",
+    "Wer die letzten Adventtage nicht nur am Punschstand verbringen will, findet in Wien noch ein dichtes Programm, vieles davon gratis."
+   ],
+   [
+    "Pop-up-Adventkalender der mdw",
+    "Bis 24. Dezember spielen Studierende und Ensembles der Universität für Musik und darstellende Kunst Wien täglich kurze Gratiskonzerte von etwa 40 Minuten, verteilt über alle 23 Bezirke. Gespielt wird an ungewöhnlichen Orten, etwa beim 48er-Tandler, am Hauptbahnhof oder an der Kunsteisbahn Engelmann."
+   ],
+   [
+    "Musikalischer Adventkalender",
+    "Noch bis 23. Dezember öffnet sich jeden Tag ein musikalisches Türchen mit insgesamt über 120 Künstlerinnen und Künstlern in kleinen Locations in ganz Wien."
+   ],
+   [
+    "Weihnachtszauber am Schwarzenbergplatz",
+    "Erstmals gibt es rund um den Hochstrahlbrunnen einen Adventmarkt mit Lichtinstallationen, Bühnenprogramm und Angeboten für Kinder. Geöffnet ist er bis 26. Dezember."
+   ],
+   [
+    "Wintertainment am Spittelberg",
+    "Im Theater am Spittelberg (Spittelberggasse 10, 7. Bezirk) läuft bis 23. Dezember ein Festival aus Musik, Theater, Kabarett und Comedy mit weihnachtlichen Elementen."
+   ]
   ],
-  "sources": [["austria.com, Event-Highlights im Advent 2026", "https://www.austria.com/artikel/wien-event-highlights-im-advent-dezember-2026/10038149"]],
+  "sources": [
+   [
+    "austria.com, Event-Highlights im Advent 2026",
+    "https://www.austria.com/artikel/wien-event-highlights-im-advent-dezember-2026/10038149"
+   ]
+  ],
   "prompt": "Illuminated Hochstrahlbrunnen fountain at Schwarzenbergplatz in Vienna at night with festive light installations and a small Christmas market, visitors seen from behind."
  }
 ]
