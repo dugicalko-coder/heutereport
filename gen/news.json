@@ -1,11 +1,172 @@
 [
  {
+  "slug": "oeffi-baustellen-wien-2027-ring-taborstrasse-u3-linie-52",
+  "ressort": "wien",
+  "date": "2026-12-20",
+  "time": "06:50",
+  "desk": "redaktion-wien",
+  "top": true,
+  "title": "Öffi-Baustellen 2027: Ring, Taborstraße und U3 werden erneuert",
+  "lead": "Die Wiener Linien tauschen 2027 rund 14,5 Kilometer Straßenbahngleise und 80 Weichen. Betroffen sind unter anderem die Linien 1, 2, 52 und 60 sowie die U3.",
+  "body": [
+   [
+    "",
+    "Die Wiener Linien haben ihr Bauprogramm für 2027 vorgestellt. Insgesamt werden rund 14,5 Kilometer Straßenbahngleise und 80 Weichen erneuert, dazu kommen Arbeiten bei U3 und U6. Das größte Projekt betrifft den Ring, den Schwedenplatz und die Taborstraße: Von Jänner bis November werden dort fast fünf Kilometer Gleise getauscht, davon rund 2.450 Meter zwischen Urania und Schwarzenbergplatz. Am Julius-Raab-Platz wird zusätzlich die Abdichtung des U4-Tunnels saniert, die U4 fährt dabei weiter."
+   ],
+   [
+    "Linie 1 und 2 mit langen Einschränkungen",
+    "Laut MeinBezirk fährt die Linie 1 ab 19. Jänner bis Ende November nicht zwischen Schwedenplatz und Prater Hauptallee. In der Taborstraße fährt von 22. Februar bis Ende Juli keine Straßenbahn, die Linie 2 wird in dieser Zeit in zwei Teile geteilt: Dornbach–Oper/Karlsplatz und Praterstern–Friedrich-Engels-Platz."
+   ],
+   [
+    "Linie 52 fünf Monate unterbrochen",
+    "In der Linzer Straße und der Schloßallee werden ab Anfang April bis Mitte September mehr als drei Kilometer Gleise erneuert. Die Linie 52 ist laut MeinBezirk von 5. April bis Mitte September zwischen Burggarten und Reinlgasse unterbrochen, als Ersatz fährt der Bus 52E. In der Lainzer Straße in Hietzing werden von März bis Jahresende rund 2,7 Kilometer Gleise getauscht. Die Linie 60 fährt in dieser Zeit nicht zwischen Dommayergasse und Hofwiesengasse, ein Ersatzbus 60E wird eingerichtet. Anrainerinnen und Anrainer können weiterhin zufahren."
+   ],
+   [
+    "U3 in den Ferien geteilt",
+    "Bei der U3 werden Weichen bei Schlachthausgasse/Erdberg und Johnstraße erneuert. In den Semester- und Osterferien ist die Strecke zwischen Schlachthausgasse und Erdberg unterbrochen, im Juli gibt es auch im westlichen Abschnitt Einschränkungen mit Ersatzverkehr. Ab August soll die U3 wieder durchgehend fahren. Bei der U6 werden die Bahnsteige in den Stationen Neue Donau und Währinger Straße-Volksoper modernisiert. Die Station Gasometer bekommt zwei neue barrierefreie Zugänge über Medwedweg und Nussbaumallee. Die Wiener Linien empfehlen, vor Fahrtantritt die aktuellen Infos auf wienerlinien.at oder in der WienMobil-App zu prüfen, da sich Termine noch ändern können."
+   ]
+  ],
+  "sources": [
+   [
+    "Wiener Linien: Baustellen-Ausblick 2027",
+    "https://www.wienerlinien.at/baustellen-ausblick-2027"
+   ],
+   [
+    "MeinBezirk, 18.12.2026",
+    "https://www.meinbezirk.at/wien/c-lokales/das-sind-die-grossen-oeffi-baustellen-2027-in-wien_a9080391"
+   ],
+   [
+    "ORF Wien",
+    "https://wien.orf.at/stories/3384275"
+   ]
+  ],
+  "prompt": "Tram track renovation work on a wide Viennese boulevard with historic buildings, construction barriers and new rails, overcast winter morning, no recognizable faces, no logos, no text."
+ },
+ {
+  "slug": "wiener-stadtwerke-eib-kredit-400-millionen-windparks",
+  "ressort": "wirtschaft",
+  "date": "2026-12-20",
+  "time": "06:35",
+  "desk": "politik-wirtschaft",
+  "lead_topic": "Photovoltaik und Energie",
+  "title": "Wiener Stadtwerke: 400 Millionen Euro EIB-Kredit für 16 Windparks",
+  "lead": "Die Europäische Investitionsbank finanziert mehr als die Hälfte eines Windkraftprogramms von Wien Energie. Die 16 Anlagen entstehen in drei Bundesländern.",
+  "body": [
+   [
+    "",
+    "Die Europäische Investitionsbank (EIB) stellt den Wiener Stadtwerken ein Darlehen über 400 Millionen Euro für den Ausbau der Windkraft zur Verfügung. Das haben beide Seiten am 16. Dezember bekanntgegeben. Mit dem Geld errichtet die Tochter Wien Energie in den kommenden fünf Jahren 16 Windparks mit einer installierten Leistung von zusammen rund 408 Megawatt."
+   ],
+   [
+    "Mehr als die Hälfte der Kosten gedeckt",
+    "Die gesamten Investitionen für die Projekte belaufen sich laut Aussendung auf 732 Millionen Euro, der EIB-Kredit deckt damit mehr als die Hälfte ab. Eine erste Tranche über 150 Millionen Euro ist bereits unterzeichnet, die zweite folgt 2027. Es handelt sich um ein Darlehen, das zurückgezahlt werden muss, nicht um eine Förderung. Die Windparks entstehen in Niederösterreich, der Steiermark und Kärnten, nicht in Wien selbst."
+   ],
+   [
+    "Ausbauziele bis 2040",
+    "Wien Energie betreibt nach eigenen Angaben bereits mehr als 30 Windparks in Österreich. Gemeinsam mit der Tochter ImWind will das Unternehmen bis 2030 Wind-, Sonnen- und Wasserkraftanlagen an bis zu 200 Standorten mit insgesamt bis zu 1.800 Megawatt betreiben. Bis 2040 sollen bis zu 100 weitere Standorte und insgesamt 2.800 Megawatt dazukommen. Rechnerisch könnten damit laut Aussendung alle Wiener Haushalte sowie ab 2040 auch der Wiener Verkehr mit U-Bahn, Straßenbahn, E-Bussen und E-Autos mit Ökostrom versorgt werden."
+   ],
+   [
+    "Versorgungssicherheit als Argument",
+    "Stadtwerke-Generaldirektor Peter Weinelt bezeichnet die Windkraft als zentral für die Energiezukunft Österreichs und will damit die Abhängigkeit von schwankenden Weltmärkten verringern. EIB-Vizepräsident Karl Nehammer betont die Versorgungssicherheit durch heimisch erzeugten Strom. Die EIB hat nach eigenen Angaben bereits jedes vierte Windrad in Österreich mitfinanziert. Auswirkungen auf die Stromtarife nennt die Aussendung nicht."
+   ]
+  ],
+  "sources": [
+   [
+    "Wiener Stadtwerke via OTS, 16.12.2026",
+    "https://www.ots.at/presseaussendung/OTS_20261216_OTS0016/wiener-stadtwerke-erhalten-400-millionen-euro-eib-finanzierung-fuer-windkraft-ausbau"
+   ],
+   [
+    "Post Wien, 19.12.2026",
+    "https://postwien.at/artikel/wiener-stadtwerke-eib-darlehen-400-millionen-16-windparks-wien-energie-2030"
+   ]
+  ],
+  "prompt": "Row of modern wind turbines on rolling Austrian hills in soft winter light, wide landscape view, no people, no logos, no text."
+ },
+ {
+  "slug": "aumannplatz-waehring-umbau-budget-2027-beschlossen",
+  "ressort": "politik",
+  "date": "2026-12-20",
+  "time": "06:20",
+  "desk": "politik-wirtschaft",
+  "title": "Aumannplatz: Währing gibt Geld für Umbau ab Frühjahr 2027 frei",
+  "lead": "Die Bezirksvertretung Währing hat das Budget 2027 beschlossen. Darin enthalten ist die Umgestaltung des Aumannplatzes mit Fußgängerzone, Bäumen und Wasserspiel.",
+  "body": [
+   [
+    "",
+    "Der Umbau des Aumannplatzes im 18. Bezirk kann starten. Die Bezirksvertretung Währing hat am 17. Dezember mehrheitlich das Bezirksbudget für 2027 beschlossen, in dem die Mittel für das Projekt enthalten sind. Zugestimmt haben laut Aussendung der Grünen die Grünen, die SPÖ und KPÖ-Links. Die NEOS lehnten das Budget ab. Das Projekt soll nun sofort ausgeschrieben werden, der Baustart ist für das Frühjahr 2027 geplant."
+   ],
+   [
+    "Fußgängerzone und mehr Grün",
+    "Der Abschnitt der Währinger Straße beim Platz soll zur Fußgängerzone werden, der Autoverkehr wird auf der Seite der Gentzgasse in beide Richtungen geführt. Geplant sind mehr Bäume und Grünflächen, neue Sitzgelegenheiten, Platz für Schanigärten und ein Wasserspiel. Ein Holzdeck soll für kleine Konzerte, Lesungen und Schulaufführungen genutzt werden. Laut ORF Wien kostet das Projekt 3,2 Millionen Euro, rund 60 Prozent sollen aus Förderungen von Stadt und Bund kommen."
+   ],
+   [
+    "Opposition wollte Bürgerbefragung",
+    "ÖVP und FPÖ hatten Anträge auf eine bezirksweite Befragung zum Umbau eingebracht, die keine Mehrheit fanden. Die Kritiker verweisen auf eine Petition für den Erhalt der stadteinwärts führenden Fahrspur in der Währinger Straße und befürchten Staus im Grätzl. Bezirksvorsteherin Silvia Nossek (Grüne) verweist auf einen Beteiligungsprozess, der bereits 2021 begonnen hat."
+   ],
+   [
+    "NEOS fordern Hitzeschutz für Schulen",
+    "Die NEOS hätten das Geld lieber für Hitzeschutz in Schulen eingesetzt. Die Grünen nennen im Budget 2027 unter anderem Außenjalousien für die Volksschule Bischof-Faber-Platz, eine Beschattung für den Anna-Freud-Kindergarten in Gersthof, den Tausch der Gasheizung in der Volksschule Klettenhofergasse sowie neue Spielgeräte im Pötzleinsdorfer Schlosspark und neue Pumpen für das Familienbad im Währinger Park."
+   ]
+  ],
+  "sources": [
+   [
+    "Grüne Währing via OTS, 18.12.2026",
+    "https://www.ots.at/presseaussendung/OTS_20261218_OTS0041/gruene-waehringnossek-veit-auch-2027-zahlreiche-investitionen-fuer-waehring"
+   ],
+   [
+    "NEOS Währing via OTS, 18.12.2026",
+    "https://www.ots.at/presseaussendung/OTS_20261218_OTS0044/hitzeschutz-fuer-schulen-vor-platzumgestaltung-neos-waehring-lehnen-budget-ab"
+   ],
+   [
+    "ORF Wien",
+    "https://wien.orf.at/stories/3383986/"
+   ],
+   [
+    "Post Wien, 19.12.2026",
+    "https://postwien.at/artikel/aumannplatz-waehring-bezirksbudget-2027-beschluss-umbau-fruehjahr-buergerbefragung-abgelehnt"
+   ]
+  ],
+  "prompt": "Small square in a Viennese residential district with old trees, benches and a tram street, early winter morning, no recognizable faces, no logos, no text."
+ },
+ {
+  "slug": "tiere-als-weihnachtsgeschenk-tierquartier-wien-warnt",
+  "ressort": "wien",
+  "date": "2026-12-20",
+  "time": "06:05",
+  "desk": "redaktion-wien",
+  "title": "Tiere als Weihnachtsgeschenk: Wien warnt vor Spontankäufen",
+  "lead": "Stadt, Bund, TierQuarTier und Tierschutzombudsstelle appellieren vor den Feiertagen, keine Tiere unüberlegt zu verschenken. Das Tierheim nimmt jedes Jahr rund 2.500 Tiere auf.",
+  "body": [
+   [
+    "",
+    "Kurz vor Weihnachten erinnern die Stadt Wien und Tierschutzorganisationen daran, dass ein Haustier kein spontanes Geschenk sein sollte. Gemeinsam appellieren Tierschutzstadtrat Jürgen Czernohorszky, Tierschutz-Staatssekretärin Ulrike Königsberger-Ludwig, TierQuarTier-Betriebsleiter Thomas Benda und die Wiener Tierschutzombudsfrau Eva Persy, die Anschaffung eines Tieres gut zu überlegen."
+   ],
+   [
+    "2.500 Tiere pro Jahr im TierQuarTier",
+    "Das TierQuarTier Wien in der Donaustadt nimmt jedes Jahr rund 2.500 Hunde, Katzen und Kleintiere auf. Es handelt sich um Fundtiere, ausgesetzte und behördlich abgenommene Tiere. Ein Teil davon wurde laut Aussendung unüberlegt gekauft und später abgegeben oder ausgesetzt, weil die Halterinnen und Halter mit der Betreuung überfordert waren. Königsberger-Ludwig warnt zudem vor günstigen Welpenangeboten im Internet, hinter denen oft illegaler Welpenhandel steckt."
+   ],
+   [
+    "Alltag vorher durchdenken",
+    "Benda rät, vor der Anschaffung einen normalen Wochentag durchzuspielen: Wer geht mit dem Hund, wie lange wäre das Tier allein, wer betreut es im Urlaub und können unerwartete Tierarztkosten bezahlt werden? Persy weist darauf hin, dass auch Kleintiere wie Kaninchen ausreichend Platz und Kontakt zu Artgenossen brauchen. Der Online-Haustiercheck der Tierschutzombudsstelle unter haustiercheck.at hilft, Zeitaufwand, Kosten, Platzbedarf und Lebenserwartung verschiedener Tierarten einzuschätzen."
+   ],
+   [
+    "Chippen und registrieren",
+    "In Österreich sind Kennzeichnung mit Mikrochip und Registrierung für Hunde und Zuchtkatzen gesetzlich vorgeschrieben. Das TierQuarTier empfiehlt, alle Katzen chippen und registrieren zu lassen und die Kontaktdaten aktuell zu halten. Wer zu Weihnachten Tierfreunden eine Freude machen will, kann statt eines Tieres eine Tierpatenschaft verschenken, Dinge von der Wunschliste des Tierheims kaufen oder für Futter und tierärztliche Versorgung spenden. Informationen dazu gibt es auf tierquartier.at."
+   ]
+  ],
+  "sources": [
+   [
+    "Stadt Wien via OTS, 19.12.2026",
+    "https://www.ots.at/presseaussendung/OTS_20261219_OTS0009/weihnachten-vergeht-die-verantwortung-fuer-ein-tier-bleibt"
+   ]
+  ],
+  "prompt": "A calm dog and a cat resting on a blanket in a bright animal shelter room with soft winter light, no people, no logos, no text."
+ },
+ {
   "slug": "wien-tourismus-beherbergungsumsatz-oktober-plus-19-prozent",
   "ressort": "wirtschaft",
   "date": "2026-12-19",
   "time": "06:50",
   "desk": "politik-wirtschaft",
-  "top": true,
   "title": "Wiener Hotels: Umsatz im Oktober um 19 Prozent über dem Vorjahr",
   "lead": "Die Wiener Beherbergungsbetriebe haben im Oktober 155,5 Millionen Euro netto umgesetzt. Auch bei den Nächtigungen liegt die Stadt bis Ende November klar im Plus.",
   "body": [
