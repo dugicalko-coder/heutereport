@@ -52,6 +52,10 @@ for n in NEWSDATA: n["kind"]="news"
 for n in NEWSDATA:
     n["img"] = n["slug"] if os.path.exists(os.path.join(OUT,"img",n["slug"]+".jpg")) else "r-"+n["ressort"]
 NEWSDATA.sort(key=lambda n:(n["date"],n["time"]), reverse=True)
+import datetime as _dt
+_d=_dt.date.fromisoformat(NEWSDATA[0]["date"])
+# Datum im Seitenkopf ohne JavaScript: Tag der neuesten Meldung
+TODAY="%s, %d. %s %d"%(["Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag","Sonntag"][_d.weekday()],_d.day,["Jänner","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"][_d.month-1],_d.year)
 DESKS = {
  "redaktion-wien": ("Redaktion Wien", "Stadt, Bezirke, Öffis, Chronik und Wetter."),
  "politik-wirtschaft": ("Ressort Politik & Wirtschaft", "Gemeinderat, Bund, Budget, Unternehmen und Geld im Alltag."),
@@ -128,7 +132,7 @@ def page(path, title, desc, body, clean, schemas=(), active=None):
 {sch}
 </head>
 <body>
-<div class="top"><div class="w"><span id="today">Mittwoch, 17. Dezember 2026</span><span>Wien, Österreich</span><span class="sp"></span><a href="{P}index.html#newsletter">Newsletter</a><a href="{P}kontakt.html">Hinweis geben</a></div></div>
+<div class="top"><div class="w"><span id="today">{TODAY}</span><span>Wien, Österreich</span><span class="sp"></span><a href="{P}index.html#newsletter">Newsletter</a><a href="{P}kontakt.html">Hinweis geben</a></div></div>
 <header class="mast"><div class="w">
 <a class="logo" href="{P}index.html" aria-label="heutereport.at Startseite"><span class="mk">hr</span><span><b>heute</b>report<i>.at</i></span></a>
 <p class="claim">Nachrichten für Wien. Jeden Tag.</p>
