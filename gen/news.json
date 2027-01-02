@@ -1,11 +1,187 @@
 [
  {
+  "slug": "silvesternacht-wien-2027-bilanz-polizei-rettung-feuerwehr",
+  "ressort": "chronik",
+  "date": "2027-01-02",
+  "time": "06:55",
+  "desk": "redaktion-wien",
+  "top": true,
+  "title": "Silvesternacht in Wien: 1.171 Polizeieinsätze, 18-Jähriger verliert Finger",
+  "lead": "Polizei, Rettung und Feuerwehr ziehen Bilanz über den Jahreswechsel. Böller und Raketen haben mehrere Menschen schwer verletzt und Wohnungen in Brand gesetzt. Fünf Automaten wurden gesprengt.",
+  "body": [
+   [
+    "",
+    "Während der Silvesterpfad laut Veranstalter ohne nennenswerte Zwischenfälle verlief, hatten die Einsatzkräfte im Rest der Stadt viel zu tun. Bei der Polizei gingen 2.329 Notrufe ein, daraus wurden 1.171 Einsätze. Die Berufsrettung rückte 1.140 Mal aus, fast gleich oft wie im Jahr davor mit 1.135 Einsätzen. Die Berufsfeuerwehr zählte 339 Einsätze."
+   ],
+   [
+    "Verletzte durch Böller und Raketen",
+    "Am Siebenbrunnenplatz in Margareten hob ein 18-Jähriger gegen 2.30 Uhr einen Böller vom Boden auf und zündete ihn an. Er explodierte in seiner Hand, laut Polizei wurden drei Finger abgetrennt. In der Geiselbergstraße in Simmering wurde ein 14-Jähriger kurz vor halb eins von Pyrotechnik getroffen und im Gesicht und an der rechten Hand verletzt. Auf der Hohen Warte in Döbling traf eine Rakete einen 69-Jährigen im Gesicht."
+   ],
+   [
+    "Brände in Favoriten und Meidling",
+    "In Favoriten fing am Nachmittag ein Balkon Feuer, nachdem Jugendliche vor dem Haus Raketen gezündet hatten. Die Flammen griffen auf eine Wohnung über. In Meidling explodierte am Abend eine Rakete auf einem Balkon. Drei Menschen erlitten leichte Rauchgasvergiftungen, eine Katze starb. Die Brandgruppe des Landeskriminalamts ermittelt in beiden Fällen. Auch in der Landstraße brannte kurz vor Mitternacht ein Balkon in einem Hochhaus, die Ursache war zuletzt offen."
+   ],
+   [
+    "Automaten gesprengt, 27 Kilo sichergestellt",
+    "Vier Zigarettenautomaten und ein Lebensmittelautomat wurden mit Pyrotechnik schwer beschädigt. Die Tatorte liegen in Favoriten, Simmering, Penzing, Hernals und der Donaustadt. Verdächtige gab es zunächst keine. Die Polizei stellte rund 790 pyrotechnische Gegenstände mit etwa 27 Kilogramm sicher. Nach dem Pyrotechnikgesetz gab es 102 Anzeigen und fünf Organmandate. Dazu kommen 43 Anzeigen, unter anderem wegen Körperverletzung, Sachbeschädigung und Brandstiftung."
+   ]
+  ],
+  "sources": [
+   [
+    "MeinBezirk, 1.1.2027",
+    "https://www.meinbezirk.at/favoriten/c-lokales/2329-notrufe-und-schwere-unfaelle-mit-pyrotechnik_a9093957"
+   ],
+   [
+    "5 Minuten, 1.1.2027",
+    "https://www.5min.at/wien/5202701011304/27-kilo-pyrotechnik-sichergestellt-ueber-1-100-polizeieinsaetze-in-wien/"
+   ],
+   [
+    "wien.ORF.at zur Berufsrettung, 1.1.2027",
+    "https://wien.orf.at/stories/3385770/"
+   ],
+   [
+    "wien.ORF.at zur Feuerwehr, 1.1.2027",
+    "https://wien.orf.at/stories/3385798/"
+   ]
+  ],
+  "prompt": "Spent firework debris on a wet Vienna residential street at dawn on New Year's Day, apartment buildings with balconies, distant blue emergency light reflections, no people, no logos, no readable text."
+ },
+ {
+  "slug": "impfen-apotheken-wien-2027-start-februar-kosten-impfungen",
+  "ressort": "wien",
+  "date": "2027-01-02",
+  "time": "06:50",
+  "desk": "redaktion-wien",
+  "title": "Impfen in der Apotheke: In Wien geht es voraussichtlich im Februar los",
+  "lead": "Seit 1. Jänner dürfen Apothekerinnen und Apotheker in Österreich impfen. In Wien fehlen noch die Auffrischungskurse. Was angeboten wird, was es kostet und wer weiter zum Arzt muss.",
+  "body": [
+   [
+    "",
+    "Die gesetzliche Grundlage gilt seit Jahresbeginn, den ersten Stich in einer Wiener Apotheke gibt es aber frühestens im Februar. Vorher müssen die Apothekerinnen und Apotheker eine Auffrischungsschulung absolvieren. Die Kurse laufen im Jänner und Februar, wie Susanne Ergott-Badawi, Vizepräsidentin der Wiener Apothekerkammer, im Gespräch mit Radio Wien erklärte."
+   ],
+   [
+    "Diese Impfungen sind geplant",
+    "Zum Start geht es um drei Angebote: FSME, Hepatitis B sowie die Kombination gegen Diphtherie, Tetanus und Keuchhusten, wahlweise mit Polio. Influenza, HPV und Covid sind vorerst nicht dabei. Nach einer Testphase könnten weitere Impfstoffe folgen. Die Impfung selbst kostet laut ORF 25 Euro, gleich viel wie in der Hausarztpraxis."
+   ],
+   [
+    "Wer sich impfen lassen kann",
+    "Das Angebot richtet sich an Personen ab 14 Jahren. Schwangere, Risikopatientinnen und Risikopatienten sowie Menschen mit Verdacht auf eine akute Erkrankung dürfen in der Apotheke nicht geimpft werden. Termine sollen online oder per App buchbar sein, auch ein spontaner Besuch ist vorgesehen."
+   ],
+   [
+    "345 Apotheken, rund 1.000 Ausgebildete",
+    "In Wien gibt es 345 Apotheken. Ob alle mitmachen, steht noch nicht fest, das Angebot soll aber die ganze Stadt abdecken. Von den etwa 3.000 Apothekerinnen und Apothekern hat rund ein Drittel den Grundkurs bereits abgeschlossen. Ein eigener Raum ist nicht nötig, ein abgetrennter Bereich genügt, wenn Hygiene und Vertraulichkeit gesichert sind."
+   ],
+   [
+    "Jahrelanger Streit mit der Ärztekammer",
+    "Die Ärztekammer hatte sich lange gegen das Impfen in Apotheken gestellt. Der Nationalrat beschloss die Regelung am 11. Dezember einstimmig. Ab 2028 soll überprüft werden, wie sich das Angebot bewährt, auch mit Blick auf gemeldete Nebenwirkungen."
+   ]
+  ],
+  "sources": [
+   [
+    "wien.ORF.at, 2.1.2027",
+    "https://wien.orf.at/stories/3385769/"
+   ],
+   [
+    "Parlamentskorrespondenz / OTS, 11.12.2026",
+    "https://www.ots.at/presseaussendung/OTS_20261211_OTS0166/nationalrat-macht-den-weg-fuer-das-impfen-in-apotheken-frei"
+   ]
+  ],
+  "prompt": "Close-up of a pharmacist's gloved hands preparing a vaccine syringe on a clean counter in a traditional Viennese pharmacy with wooden drawers, soft daylight, no faces, no logos, no readable labels."
+ },
+ {
+  "slug": "e-mopeds-wien-ma-48-1163-abgeschleppt-geschreddert",
+  "ressort": "wien",
+  "date": "2027-01-02",
+  "time": "06:45",
+  "desk": "redaktion-wien",
+  "title": "MA 48 schleppte 2026 mehr als 1.100 E-Mopeds ab, rund 1.000 sind geschreddert",
+  "lead": "Seit Oktober gelten für E-Mopeds strengere Regeln. Viele Fahrzeuge landeten danach herrenlos auf der Straße. Ein großer Teil davon ist jetzt Altmetall.",
+  "body": [
+   [
+    "",
+    "Die MA 48 hat im vergangenen Jahr 1.163 widerrechtlich abgestellte E-Mopeds von Wiens Straßen geholt. 941 davon wurden nach dem 1. Oktober 2026 abgeschleppt, also in nur drei Monaten. Rund 1.000 Stück sind bereits geschreddert, berichtet der ORF Wien."
+   ],
+   [
+    "Warum so viele Fahrzeuge zurückblieben",
+    "Mit 1. Oktober trat eine Novelle der Straßenverkehrsordnung in Kraft. Seither dürfen E-Mopeds nicht mehr auf Radwegen fahren. Sie brauchen eine Zulassung und ein Kennzeichen, dazu kommen Führerschein- und Helmpflicht. Vor allem für viele Essenszusteller wurden die Fahrzeuge damit unbrauchbar. Bei günstigen Importmodellen fehlen laut Bezirksjournal oft die nötigen Papiere für eine Anmeldung."
+   ],
+   [
+    "Vom Abstellplatz in Simmering in den Schredder",
+    "Abgeschleppte E-Mopeds kommen zuerst auf den Platz der MA 48 in Simmering. Nach Angaben vom Herbst haben Besitzer zwei Monate Zeit, sie abzuholen, danach gehören sie der Stadt. Zerkleinert werden sie bei einem Recyclingbetrieb in Laxenburg. Pro Durchgang verarbeitet die Anlage etwa eine Tonne, das dauert 20 bis 30 Sekunden. Eisen, Kupfer und Messing werden weiterverkauft. Der größere Teil eines E-Mopeds besteht laut dem Betrieb aber aus Kunststoff und Gummi."
+   ],
+   [
+    "Kosten und Ausblick",
+    "Für die Stadt ist die Aktion laut Roland Kolb, dem stellvertretenden Leiter der Abschleppgruppe, ein Nullsummenspiel: Der Erlös aus dem Schrott deckt die Kosten fürs Abschleppen. Kolb rechnet damit, dass die Zahl der Abschleppungen Anfang 2027 gegen null geht, weil fast alle herrenlosen Fahrzeuge gefunden seien."
+   ],
+   [
+    "So entsorgt man ein E-Moped richtig",
+    "Wer noch ein unbrauchbares E-Moped daheim hat, kann es kostenlos auf einem Mistplatz der Stadt abgeben. Die MA 48 empfiehlt, den Akku vorher auszubauen und getrennt abzugeben. Beschädigte Lithium-Ionen-Akkus können gefährlich reagieren."
+   ]
+  ],
+  "sources": [
+   [
+    "wien.ORF.at, 2.1.2027",
+    "https://wien.orf.at/stories/3385517/"
+   ],
+   [
+    "Bezirksjournal, 15.10.2026",
+    "https://www.bezirksjournal.at/chronik/hunderte-e-mopeds-in-wien-illegal-entsorgt-nur-19-auf-mistplaetzen-abgegeben/"
+   ],
+   [
+    "Kosmo, Herbst 2026",
+    "https://www.kosmo.at/hunderte-e-mopeds-verschwinden-aus-wien-jetzt-laeuft-die-frist/"
+   ]
+  ],
+  "prompt": "Rows of worn electric mopeds parked tightly in an outdoor municipal impound lot in Vienna on a grey winter day, no people, no logos, no licence plates, no readable text."
+ },
+ {
+  "slug": "neujahrskonzert-2028-andris-nelsons-wiener-philharmoniker",
+  "ressort": "kultur-freizeit",
+  "date": "2027-01-02",
+  "time": "06:40",
+  "desk": "kultur-leben",
+  "title": "Neujahrskonzert 2028: Andris Nelsons kehrt ans Pult der Philharmoniker zurück",
+  "lead": "Die Wiener Philharmoniker haben am Neujahrstag verraten, wer im kommenden Jahr dirigiert. Für den Letten Andris Nelsons ist es nach 2020 das zweite Neujahrskonzert.",
+  "body": [
+   [
+    "",
+    "Kaum war das Neujahrskonzert 2027 unter Tugan Sochijew zu Ende, stand der nächste Name fest: Am 1. Jänner 2028 leitet Andris Nelsons das Konzert im Wiener Musikverein. Das gaben die Wiener Philharmoniker am Freitag bekannt."
+   ],
+   [
+    "Zweites Neujahrskonzert nach acht Jahren",
+    "Nelsons dirigierte das Neujahrskonzert erstmals 2020. Damals griff er beim „Postillon-Galopp“ selbst zur Trompete, dem Instrument, mit dem er seine Laufbahn begonnen hatte. Mit dem Orchester arbeitet er seit 2010 zusammen. 2022 und 2024 leitete er das Sommernachtskonzert in Schönbrunn. Im Mai 2026 wurde er Ehrenmitglied der Philharmoniker."
+   ],
+   [
+    "Von Riga nach Leipzig und Boston",
+    "Der Dirigent wurde 1978 in Riga geboren und war mit 24 Jahren Chefdirigent der Lettischen Nationaloper. 2010 gab er mit „Carmen“ sein Debüt an der Wiener Staatsoper. Heute ist er Gewandhauskapellmeister in Leipzig. Das Boston Symphony Orchestra leitet er noch bis zum Spätsommer 2027. Mit den Wiener Philharmonikern hat er alle Symphonien Beethovens aufgenommen, 2026 erschien ein Zyklus mit den Symphonien Gustav Mahlers."
+   ],
+   [
+    "Karten nur über die Verlosung",
+    "Wer im Saal sitzen will, braucht Glück. Die Philharmoniker verlosen die Karten über ihre Website. Für das Konzert 2027 war die Anmeldung von 1. bis 28. Februar 2026 möglich, pro Person gab es höchstens zwei Karten, die Preise lagen zwischen 40 und 1.320 Euro. Die Bedingungen für 2028 waren bei Redaktionsschluss noch nicht veröffentlicht, die Verlosung ist derzeit nicht aktiv. Das Orchester warnt vor überteuerten Karten von Wiederverkäufern."
+   ]
+  ],
+  "sources": [
+   [
+    "Wiener Philharmoniker, 1.1.2027",
+    "https://www.wienerphilharmoniker.at/de/magazin/andris-nelsons-wird-das-neujahrskonzert-2028-dirigieren/6237"
+   ],
+   [
+    "wien.ORF.at, 1.1.2027",
+    "https://wien.orf.at/stories/3385802/"
+   ],
+   [
+    "Wiener Philharmoniker, Karteninformation",
+    "https://www.wienerphilharmoniker.at/neujahrskonzert/karteninformation"
+   ]
+  ],
+  "prompt": "Empty golden classical concert hall in Vienna decorated with lavish flowers, conductor's podium and music stands in the foreground, warm light, no people, no logos, no readable text."
+ },
+ {
   "slug": "silvesterpfad-wien-680000-besucher-bilanz-2027",
   "ressort": "wien",
   "date": "2027-01-01",
   "time": "06:55",
   "desk": "redaktion-wien",
-  "top": true,
   "title": "680.000 Menschen am Wiener Silvesterpfad: Innenstadt ab 22.50 Uhr voll",
   "lead": "Um rund 130.000 Gäste mehr als im Vorjahr haben in der City und im Prater ins Jahr 2027 gefeiert. Gegen 23.25 Uhr war auch am Rathausplatz Schluss mit dem Einlass. Der Veranstalter meldet keine nennenswerten Zwischenfälle.",
   "body": [
